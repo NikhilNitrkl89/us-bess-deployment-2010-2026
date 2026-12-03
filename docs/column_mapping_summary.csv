@@ -1,0 +1,83 @@
+canonical,raw_column,year
+ba_code,Balancing Authority Code,2013–2025
+ba_name,Balancing Authority Name,2013–2025
+county,COUNTY,2010–2011
+county,County,2012–2025
+cpl_ac,AC Coupled,2023–2025
+cpl_dc,DC Coupled,2023–2025
+cpl_dc_tight,DC Tightly Coupled,2023–2025
+cpl_independent,Independent,2023–2025
+direct_support,Direct Support of Another Unit,2023–2025
+ds_gen_1,Direct Support Gen ID 1,2023–2025
+ds_gen_2,Direct Support Gen ID 2,2023–2025
+ds_gen_3,Direct Support Gen ID 3,2023–2025
+ds_plant_1,Direct Support Plant ID 1,2023–2025
+ds_plant_2,Direct Support Plant ID 2,2023–2025
+ds_plant_3,Direct Support Plant ID 3,2023–2025
+enclosure,Storage Enclosure Type,2016–2025
+energy_mwh,Nameplate Energy Capacity (MWh),2016–2025
+energy_source_1,ENERGY_SOURCE_1,2010–2011
+energy_source_1,Energy Source 1,2012–2025
+gen_id,GENERATOR_ID,2010–2011
+gen_id,Generator ID,2012–2025
+latitude,Latitude,2012–2025
+longitude,Longitude,2012–2025
+max_charge_mw,Maximum Charge Rate (MW),2016–2025
+max_discharge_mw,Maximum Discharge Rate (MW),2016–2025
+nameplate_mw,NAMEPLATE,2010–2011
+nameplate_mw,Nameplate Capacity (MW),2012–2025
+nerc_region,NERC,2010–2010
+nerc_region,NERC Region,2012–2025
+operating_month,OPERATING_MONTH,2010–2011
+operating_month,Operating Month,2012–2025
+operating_year,OPERATING_YEAR,2010–2011
+operating_year,Operating Year,2012–2025
+owner_id,OWNERSHIP_ID,2010–2011
+owner_id,Ownership ID,2012–2025
+owner_name,OWNER_NAME,2010–2011
+owner_name,Owner Name,2012–2025
+ownership,OWNERSHIP,2010–2011
+ownership,Ownership,2012–2025
+pct_owned,PERCENT_OWNED,2010–2011
+pct_owned,Percent Owned,2012–2025
+planned_month,CURRENT_MONTH,2010–2011
+planned_month,Current Month,2012–2025
+planned_year,CURRENT_YEAR,2010–2011
+planned_year,Current Year,2012–2025
+plant_id,PLANT_CODE,2010–2011
+plant_id,Plant Code,2012–2025
+plant_name,PLANT_NAME,2010–2011
+plant_name,Plant Name,2012–2025
+prime_mover,PRIME_MOVER,2010–2011
+prime_mover,Prime Mover,2012–2025
+retirement_month,RETIREMENT_MONTH,2010–2011
+retirement_month,Retirement Month,2012–2025
+retirement_year,RETIREMENT_YEAR,2010–2011
+retirement_year,Retirement Year,2012–2025
+sector_name,SECTOR_NAME,2010–2011
+sector_name,Sector Name,2012–2025
+state,STATE,2010–2011
+state,State,2012–2025
+status,STATUS,2010–2011
+status,Status,2012–2025
+storage_tech_1,Storage Technology 1,2016–2025
+storage_tech_2,Storage Technology 2,2016–2025
+summer_mw,SUMMER_CAPABILITY,2010–2011
+summer_mw,Summer Capacity (MW),2012–2025
+support_td,Support T&D Asset,2023–2025
+technology,Technology,2014–2025
+uc_arbitrage,Arbitrage,2016–2025
+uc_backup,Backup Power,2016–2025
+uc_excess_wind_solar,Excess Wind and Solar Generation,2016–2025
+uc_freq_reg,Frequency Regulation,2016–2025
+uc_load_following,Load Following,2016–2025
+uc_load_mgmt,Load Management,2016–2025
+uc_peak_shaving,System Peak Shaving,2016–2025
+uc_ramping_spin,Ramping / Spinning Reserve,2016–2025
+uc_renewable_firming,Co-Located Renewable Firming,2016–2025
+uc_td_deferral,Transmission and Distribution Deferral,2016–2025
+uc_voltage,Voltage or Reactive Power Support,2016–2025
+utility_id,UTILITY_ID,2010–2011
+utility_id,Utility ID,2012–2025
+utility_name,UTILITY_NAME,2010–2011
+utility_name,Utility Name,2012–2025

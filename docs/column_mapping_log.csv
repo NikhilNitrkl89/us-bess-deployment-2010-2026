@@ -1,0 +1,2038 @@
+file,sheet,raw_column,canonical
+3_4_Energy_Storage_Y2016.xlsx,Operable,Utility ID,utility_id
+3_4_Energy_Storage_Y2016.xlsx,Operable,Utility Name,utility_name
+3_4_Energy_Storage_Y2016.xlsx,Operable,Plant Code,plant_id
+3_4_Energy_Storage_Y2016.xlsx,Operable,Plant Name,plant_name
+3_4_Energy_Storage_Y2016.xlsx,Operable,State,state
+3_4_Energy_Storage_Y2016.xlsx,Operable,County,county
+3_4_Energy_Storage_Y2016.xlsx,Operable,Generator ID,gen_id
+3_4_Energy_Storage_Y2016.xlsx,Operable,Status,status
+3_4_Energy_Storage_Y2016.xlsx,Operable,Technology,technology
+3_4_Energy_Storage_Y2016.xlsx,Operable,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2016.xlsx,Operable,Sector Name,sector_name
+3_4_Energy_Storage_Y2016.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2016.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2016.xlsx,Operable,Operating Month,operating_month
+3_4_Energy_Storage_Y2016.xlsx,Operable,Operating Year,operating_year
+3_4_Energy_Storage_Y2016.xlsx,Operable,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2016.xlsx,Operable,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2016.xlsx,Operable,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2016.xlsx,Operable,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2016.xlsx,Operable,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2016.xlsx,Operable,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2016.xlsx,Operable,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2016.xlsx,Operable,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2016.xlsx,Operable,Load Following,uc_load_following
+3_4_Energy_Storage_Y2016.xlsx,Operable,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2016.xlsx,Operable,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2016.xlsx,Operable,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2016.xlsx,Operable,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2016.xlsx,Operable,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2016.xlsx,Operable,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2016.xlsx,Operable,Backup Power,uc_backup
+3_4_Energy_Storage_Y2016.xlsx,Operable,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Utility ID,utility_id
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Utility Name,utility_name
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Plant Code,plant_id
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Plant Name,plant_name
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,State,state
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,County,county
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Generator ID,gen_id
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Status,status
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Technology,technology
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Sector Name,sector_name
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Load Following,uc_load_following
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Backup Power,uc_backup
+3_4_Energy_Storage_Y2016.xlsx,Retired and Canceled,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2017.xlsx,Operable,Utility ID,utility_id
+3_4_Energy_Storage_Y2017.xlsx,Operable,Utility Name,utility_name
+3_4_Energy_Storage_Y2017.xlsx,Operable,Plant Code,plant_id
+3_4_Energy_Storage_Y2017.xlsx,Operable,Plant Name,plant_name
+3_4_Energy_Storage_Y2017.xlsx,Operable,State,state
+3_4_Energy_Storage_Y2017.xlsx,Operable,County,county
+3_4_Energy_Storage_Y2017.xlsx,Operable,Generator ID,gen_id
+3_4_Energy_Storage_Y2017.xlsx,Operable,Status,status
+3_4_Energy_Storage_Y2017.xlsx,Operable,Technology,technology
+3_4_Energy_Storage_Y2017.xlsx,Operable,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2017.xlsx,Operable,Sector Name,sector_name
+3_4_Energy_Storage_Y2017.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2017.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2017.xlsx,Operable,Operating Month,operating_month
+3_4_Energy_Storage_Y2017.xlsx,Operable,Operating Year,operating_year
+3_4_Energy_Storage_Y2017.xlsx,Operable,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2017.xlsx,Operable,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2017.xlsx,Operable,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2017.xlsx,Operable,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2017.xlsx,Operable,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2017.xlsx,Operable,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2017.xlsx,Operable,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2017.xlsx,Operable,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2017.xlsx,Operable,Load Following,uc_load_following
+3_4_Energy_Storage_Y2017.xlsx,Operable,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2017.xlsx,Operable,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2017.xlsx,Operable,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2017.xlsx,Operable,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2017.xlsx,Operable,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2017.xlsx,Operable,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2017.xlsx,Operable,Backup Power,uc_backup
+3_4_Energy_Storage_Y2017.xlsx,Operable,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Utility ID,utility_id
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Utility Name,utility_name
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Plant Code,plant_id
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Plant Name,plant_name
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,State,state
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,County,county
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Generator ID,gen_id
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Status,status
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Technology,technology
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Sector Name,sector_name
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Operating Month,operating_month
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Operating Year,operating_year
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Load Following,uc_load_following
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Backup Power,uc_backup
+3_4_Energy_Storage_Y2017.xlsx,Retired and Canceled,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2018.xlsx,Operable,Utility ID,utility_id
+3_4_Energy_Storage_Y2018.xlsx,Operable,Utility Name,utility_name
+3_4_Energy_Storage_Y2018.xlsx,Operable,Plant Code,plant_id
+3_4_Energy_Storage_Y2018.xlsx,Operable,Plant Name,plant_name
+3_4_Energy_Storage_Y2018.xlsx,Operable,State,state
+3_4_Energy_Storage_Y2018.xlsx,Operable,County,county
+3_4_Energy_Storage_Y2018.xlsx,Operable,Generator ID,gen_id
+3_4_Energy_Storage_Y2018.xlsx,Operable,Status,status
+3_4_Energy_Storage_Y2018.xlsx,Operable,Technology,technology
+3_4_Energy_Storage_Y2018.xlsx,Operable,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2018.xlsx,Operable,Sector Name,sector_name
+3_4_Energy_Storage_Y2018.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2018.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2018.xlsx,Operable,Operating Month,operating_month
+3_4_Energy_Storage_Y2018.xlsx,Operable,Operating Year,operating_year
+3_4_Energy_Storage_Y2018.xlsx,Operable,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2018.xlsx,Operable,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2018.xlsx,Operable,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2018.xlsx,Operable,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2018.xlsx,Operable,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2018.xlsx,Operable,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2018.xlsx,Operable,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2018.xlsx,Operable,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2018.xlsx,Operable,Load Following,uc_load_following
+3_4_Energy_Storage_Y2018.xlsx,Operable,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2018.xlsx,Operable,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2018.xlsx,Operable,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2018.xlsx,Operable,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2018.xlsx,Operable,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2018.xlsx,Operable,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2018.xlsx,Operable,Backup Power,uc_backup
+3_4_Energy_Storage_Y2018.xlsx,Operable,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Utility ID,utility_id
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Utility Name,utility_name
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Plant Code,plant_id
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Plant Name,plant_name
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,State,state
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,County,county
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Generator ID,gen_id
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Status,status
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Technology,technology
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Sector Name,sector_name
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Operating Month,operating_month
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Operating Year,operating_year
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Load Following,uc_load_following
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Backup Power,uc_backup
+3_4_Energy_Storage_Y2018.xlsx,Retired and Canceled,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2019.xlsx,Operable,Utility ID,utility_id
+3_4_Energy_Storage_Y2019.xlsx,Operable,Utility Name,utility_name
+3_4_Energy_Storage_Y2019.xlsx,Operable,Plant Code,plant_id
+3_4_Energy_Storage_Y2019.xlsx,Operable,Plant Name,plant_name
+3_4_Energy_Storage_Y2019.xlsx,Operable,State,state
+3_4_Energy_Storage_Y2019.xlsx,Operable,County,county
+3_4_Energy_Storage_Y2019.xlsx,Operable,Generator ID,gen_id
+3_4_Energy_Storage_Y2019.xlsx,Operable,Status,status
+3_4_Energy_Storage_Y2019.xlsx,Operable,Technology,technology
+3_4_Energy_Storage_Y2019.xlsx,Operable,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2019.xlsx,Operable,Sector Name,sector_name
+3_4_Energy_Storage_Y2019.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2019.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2019.xlsx,Operable,Operating Month,operating_month
+3_4_Energy_Storage_Y2019.xlsx,Operable,Operating Year,operating_year
+3_4_Energy_Storage_Y2019.xlsx,Operable,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2019.xlsx,Operable,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2019.xlsx,Operable,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2019.xlsx,Operable,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2019.xlsx,Operable,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2019.xlsx,Operable,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2019.xlsx,Operable,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2019.xlsx,Operable,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2019.xlsx,Operable,Load Following,uc_load_following
+3_4_Energy_Storage_Y2019.xlsx,Operable,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2019.xlsx,Operable,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2019.xlsx,Operable,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2019.xlsx,Operable,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2019.xlsx,Operable,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2019.xlsx,Operable,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2019.xlsx,Operable,Backup Power,uc_backup
+3_4_Energy_Storage_Y2019.xlsx,Operable,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Utility ID,utility_id
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Utility Name,utility_name
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Plant Code,plant_id
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Plant Name,plant_name
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,State,state
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,County,county
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Generator ID,gen_id
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Status,status
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Technology,technology
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Sector Name,sector_name
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Operating Month,operating_month
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Operating Year,operating_year
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Load Following,uc_load_following
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Backup Power,uc_backup
+3_4_Energy_Storage_Y2019.xlsx,Retired and Canceled,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2020.xlsx,Operable,Utility ID,utility_id
+3_4_Energy_Storage_Y2020.xlsx,Operable,Utility Name,utility_name
+3_4_Energy_Storage_Y2020.xlsx,Operable,Plant Code,plant_id
+3_4_Energy_Storage_Y2020.xlsx,Operable,Plant Name,plant_name
+3_4_Energy_Storage_Y2020.xlsx,Operable,State,state
+3_4_Energy_Storage_Y2020.xlsx,Operable,County,county
+3_4_Energy_Storage_Y2020.xlsx,Operable,Generator ID,gen_id
+3_4_Energy_Storage_Y2020.xlsx,Operable,Status,status
+3_4_Energy_Storage_Y2020.xlsx,Operable,Technology,technology
+3_4_Energy_Storage_Y2020.xlsx,Operable,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2020.xlsx,Operable,Sector Name,sector_name
+3_4_Energy_Storage_Y2020.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2020.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2020.xlsx,Operable,Operating Month,operating_month
+3_4_Energy_Storage_Y2020.xlsx,Operable,Operating Year,operating_year
+3_4_Energy_Storage_Y2020.xlsx,Operable,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2020.xlsx,Operable,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2020.xlsx,Operable,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2020.xlsx,Operable,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2020.xlsx,Operable,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2020.xlsx,Operable,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2020.xlsx,Operable,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2020.xlsx,Operable,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2020.xlsx,Operable,Load Following,uc_load_following
+3_4_Energy_Storage_Y2020.xlsx,Operable,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2020.xlsx,Operable,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2020.xlsx,Operable,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2020.xlsx,Operable,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2020.xlsx,Operable,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2020.xlsx,Operable,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2020.xlsx,Operable,Backup Power,uc_backup
+3_4_Energy_Storage_Y2020.xlsx,Operable,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Utility ID,utility_id
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Utility Name,utility_name
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Plant Code,plant_id
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Plant Name,plant_name
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,State,state
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,County,county
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Generator ID,gen_id
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Status,status
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Technology,technology
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Sector Name,sector_name
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Operating Month,operating_month
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Operating Year,operating_year
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Load Following,uc_load_following
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Backup Power,uc_backup
+3_4_Energy_Storage_Y2020.xlsx,Retired and Canceled,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2021.xlsx,Operable,Utility ID,utility_id
+3_4_Energy_Storage_Y2021.xlsx,Operable,Utility Name,utility_name
+3_4_Energy_Storage_Y2021.xlsx,Operable,Plant Code,plant_id
+3_4_Energy_Storage_Y2021.xlsx,Operable,Plant Name,plant_name
+3_4_Energy_Storage_Y2021.xlsx,Operable,State,state
+3_4_Energy_Storage_Y2021.xlsx,Operable,County,county
+3_4_Energy_Storage_Y2021.xlsx,Operable,Generator ID,gen_id
+3_4_Energy_Storage_Y2021.xlsx,Operable,Status,status
+3_4_Energy_Storage_Y2021.xlsx,Operable,Technology,technology
+3_4_Energy_Storage_Y2021.xlsx,Operable,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2021.xlsx,Operable,Sector Name,sector_name
+3_4_Energy_Storage_Y2021.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2021.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2021.xlsx,Operable,Operating Month,operating_month
+3_4_Energy_Storage_Y2021.xlsx,Operable,Operating Year,operating_year
+3_4_Energy_Storage_Y2021.xlsx,Operable,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2021.xlsx,Operable,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2021.xlsx,Operable,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2021.xlsx,Operable,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2021.xlsx,Operable,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2021.xlsx,Operable,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2021.xlsx,Operable,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2021.xlsx,Operable,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2021.xlsx,Operable,Load Following,uc_load_following
+3_4_Energy_Storage_Y2021.xlsx,Operable,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2021.xlsx,Operable,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2021.xlsx,Operable,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2021.xlsx,Operable,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2021.xlsx,Operable,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2021.xlsx,Operable,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2021.xlsx,Operable,Backup Power,uc_backup
+3_4_Energy_Storage_Y2021.xlsx,Operable,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Utility ID,utility_id
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Utility Name,utility_name
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Plant Code,plant_id
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Plant Name,plant_name
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,State,state
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,County,county
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Generator ID,gen_id
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Status,status
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Technology,technology
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Sector Name,sector_name
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Operating Month,operating_month
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Operating Year,operating_year
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Load Following,uc_load_following
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Backup Power,uc_backup
+3_4_Energy_Storage_Y2021.xlsx,Retired and Canceled,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2022.xlsx,Operable,Utility ID,utility_id
+3_4_Energy_Storage_Y2022.xlsx,Operable,Utility Name,utility_name
+3_4_Energy_Storage_Y2022.xlsx,Operable,Plant Code,plant_id
+3_4_Energy_Storage_Y2022.xlsx,Operable,Plant Name,plant_name
+3_4_Energy_Storage_Y2022.xlsx,Operable,State,state
+3_4_Energy_Storage_Y2022.xlsx,Operable,County,county
+3_4_Energy_Storage_Y2022.xlsx,Operable,Generator ID,gen_id
+3_4_Energy_Storage_Y2022.xlsx,Operable,Status,status
+3_4_Energy_Storage_Y2022.xlsx,Operable,Technology,technology
+3_4_Energy_Storage_Y2022.xlsx,Operable,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2022.xlsx,Operable,Sector Name,sector_name
+3_4_Energy_Storage_Y2022.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2022.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2022.xlsx,Operable,Operating Month,operating_month
+3_4_Energy_Storage_Y2022.xlsx,Operable,Operating Year,operating_year
+3_4_Energy_Storage_Y2022.xlsx,Operable,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2022.xlsx,Operable,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2022.xlsx,Operable,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2022.xlsx,Operable,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2022.xlsx,Operable,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2022.xlsx,Operable,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2022.xlsx,Operable,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2022.xlsx,Operable,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2022.xlsx,Operable,Load Following,uc_load_following
+3_4_Energy_Storage_Y2022.xlsx,Operable,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2022.xlsx,Operable,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2022.xlsx,Operable,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2022.xlsx,Operable,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2022.xlsx,Operable,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2022.xlsx,Operable,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2022.xlsx,Operable,Backup Power,uc_backup
+3_4_Energy_Storage_Y2022.xlsx,Operable,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Utility ID,utility_id
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Utility Name,utility_name
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Plant Code,plant_id
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Plant Name,plant_name
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,State,state
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,County,county
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Generator ID,gen_id
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Status,status
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Technology,technology
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Sector Name,sector_name
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Operating Month,operating_month
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Operating Year,operating_year
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Load Following,uc_load_following
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Backup Power,uc_backup
+3_4_Energy_Storage_Y2022.xlsx,Retired and Canceled,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2023.xlsx,Operable,Utility ID,utility_id
+3_4_Energy_Storage_Y2023.xlsx,Operable,Utility Name,utility_name
+3_4_Energy_Storage_Y2023.xlsx,Operable,Plant Code,plant_id
+3_4_Energy_Storage_Y2023.xlsx,Operable,Plant Name,plant_name
+3_4_Energy_Storage_Y2023.xlsx,Operable,State,state
+3_4_Energy_Storage_Y2023.xlsx,Operable,County,county
+3_4_Energy_Storage_Y2023.xlsx,Operable,Generator ID,gen_id
+3_4_Energy_Storage_Y2023.xlsx,Operable,Status,status
+3_4_Energy_Storage_Y2023.xlsx,Operable,Technology,technology
+3_4_Energy_Storage_Y2023.xlsx,Operable,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2023.xlsx,Operable,Sector Name,sector_name
+3_4_Energy_Storage_Y2023.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2023.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2023.xlsx,Operable,Operating Month,operating_month
+3_4_Energy_Storage_Y2023.xlsx,Operable,Operating Year,operating_year
+3_4_Energy_Storage_Y2023.xlsx,Operable,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2023.xlsx,Operable,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2023.xlsx,Operable,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2023.xlsx,Operable,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2023.xlsx,Operable,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2023.xlsx,Operable,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2023.xlsx,Operable,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2023.xlsx,Operable,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2023.xlsx,Operable,Load Following,uc_load_following
+3_4_Energy_Storage_Y2023.xlsx,Operable,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2023.xlsx,Operable,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2023.xlsx,Operable,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2023.xlsx,Operable,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2023.xlsx,Operable,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2023.xlsx,Operable,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2023.xlsx,Operable,Backup Power,uc_backup
+3_4_Energy_Storage_Y2023.xlsx,Operable,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2023.xlsx,Operable,AC Coupled,cpl_ac
+3_4_Energy_Storage_Y2023.xlsx,Operable,DC Coupled,cpl_dc
+3_4_Energy_Storage_Y2023.xlsx,Operable,DC Tightly Coupled,cpl_dc_tight
+3_4_Energy_Storage_Y2023.xlsx,Operable,Independent,cpl_independent
+3_4_Energy_Storage_Y2023.xlsx,Operable,Direct Support of Another Unit,direct_support
+3_4_Energy_Storage_Y2023.xlsx,Operable,Direct Support Plant ID 1,ds_plant_1
+3_4_Energy_Storage_Y2023.xlsx,Operable,Direct Support Gen ID 1,ds_gen_1
+3_4_Energy_Storage_Y2023.xlsx,Operable,Direct Support Plant ID 2,ds_plant_2
+3_4_Energy_Storage_Y2023.xlsx,Operable,Direct Support Gen ID 2,ds_gen_2
+3_4_Energy_Storage_Y2023.xlsx,Operable,Direct Support Plant ID 3,ds_plant_3
+3_4_Energy_Storage_Y2023.xlsx,Operable,Direct Support Gen ID 3,ds_gen_3
+3_4_Energy_Storage_Y2023.xlsx,Operable,Support T&D Asset,support_td
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Utility ID,utility_id
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Utility Name,utility_name
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Plant Code,plant_id
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Plant Name,plant_name
+3_4_Energy_Storage_Y2023.xlsx,Proposed,State,state
+3_4_Energy_Storage_Y2023.xlsx,Proposed,County,county
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Generator ID,gen_id
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Status,status
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Technology,technology
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Sector Name,sector_name
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Current Month,planned_month
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Current Year,planned_year
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Load Following,uc_load_following
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2023.xlsx,Proposed,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Backup Power,uc_backup
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2023.xlsx,Proposed,AC Coupled,cpl_ac
+3_4_Energy_Storage_Y2023.xlsx,Proposed,DC Coupled,cpl_dc
+3_4_Energy_Storage_Y2023.xlsx,Proposed,DC Tightly Coupled,cpl_dc_tight
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Independent,cpl_independent
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Direct Support of Another Unit,direct_support
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Direct Support Plant ID 1,ds_plant_1
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Direct Support Gen ID 1,ds_gen_1
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Direct Support Plant ID 2,ds_plant_2
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Direct Support Gen ID 2,ds_gen_2
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Direct Support Plant ID 3,ds_plant_3
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Direct Support Gen ID 3,ds_gen_3
+3_4_Energy_Storage_Y2023.xlsx,Proposed,Support T&D Asset,support_td
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Utility ID,utility_id
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Utility Name,utility_name
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Plant Code,plant_id
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Plant Name,plant_name
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,State,state
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,County,county
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Generator ID,gen_id
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Status,status
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Technology,technology
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Sector Name,sector_name
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Operating Month,operating_month
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Operating Year,operating_year
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Load Following,uc_load_following
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Backup Power,uc_backup
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,AC Coupled,cpl_ac
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,DC Coupled,cpl_dc
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,DC Tightly Coupled,cpl_dc_tight
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Independent,cpl_independent
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Direct Support of Another Unit,direct_support
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Direct Support Plant ID 1,ds_plant_1
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Direct Support Gen ID 1,ds_gen_1
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Direct Support Plant ID 2,ds_plant_2
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Direct Support Gen ID 2,ds_gen_2
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Direct Support Plant ID 3,ds_plant_3
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Direct Support Gen ID 3,ds_gen_3
+3_4_Energy_Storage_Y2023.xlsx,Retired and Canceled,Support T&D Asset,support_td
+3_4_Energy_Storage_Y2024.xlsx,Operable,Utility ID,utility_id
+3_4_Energy_Storage_Y2024.xlsx,Operable,Utility Name,utility_name
+3_4_Energy_Storage_Y2024.xlsx,Operable,Plant Code,plant_id
+3_4_Energy_Storage_Y2024.xlsx,Operable,Plant Name,plant_name
+3_4_Energy_Storage_Y2024.xlsx,Operable,State,state
+3_4_Energy_Storage_Y2024.xlsx,Operable,County,county
+3_4_Energy_Storage_Y2024.xlsx,Operable,Generator ID,gen_id
+3_4_Energy_Storage_Y2024.xlsx,Operable,Status,status
+3_4_Energy_Storage_Y2024.xlsx,Operable,Technology,technology
+3_4_Energy_Storage_Y2024.xlsx,Operable,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2024.xlsx,Operable,Sector Name,sector_name
+3_4_Energy_Storage_Y2024.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2024.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2024.xlsx,Operable,Operating Month,operating_month
+3_4_Energy_Storage_Y2024.xlsx,Operable,Operating Year,operating_year
+3_4_Energy_Storage_Y2024.xlsx,Operable,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2024.xlsx,Operable,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2024.xlsx,Operable,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2024.xlsx,Operable,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2024.xlsx,Operable,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2024.xlsx,Operable,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2024.xlsx,Operable,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2024.xlsx,Operable,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2024.xlsx,Operable,Load Following,uc_load_following
+3_4_Energy_Storage_Y2024.xlsx,Operable,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2024.xlsx,Operable,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2024.xlsx,Operable,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2024.xlsx,Operable,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2024.xlsx,Operable,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2024.xlsx,Operable,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2024.xlsx,Operable,Backup Power,uc_backup
+3_4_Energy_Storage_Y2024.xlsx,Operable,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2024.xlsx,Operable,AC Coupled,cpl_ac
+3_4_Energy_Storage_Y2024.xlsx,Operable,DC Coupled,cpl_dc
+3_4_Energy_Storage_Y2024.xlsx,Operable,DC Tightly Coupled,cpl_dc_tight
+3_4_Energy_Storage_Y2024.xlsx,Operable,Independent,cpl_independent
+3_4_Energy_Storage_Y2024.xlsx,Operable,Direct Support of Another Unit,direct_support
+3_4_Energy_Storage_Y2024.xlsx,Operable,Direct Support Plant ID 1,ds_plant_1
+3_4_Energy_Storage_Y2024.xlsx,Operable,Direct Support Gen ID 1,ds_gen_1
+3_4_Energy_Storage_Y2024.xlsx,Operable,Direct Support Plant ID 2,ds_plant_2
+3_4_Energy_Storage_Y2024.xlsx,Operable,Direct Support Gen ID 2,ds_gen_2
+3_4_Energy_Storage_Y2024.xlsx,Operable,Direct Support Plant ID 3,ds_plant_3
+3_4_Energy_Storage_Y2024.xlsx,Operable,Direct Support Gen ID 3,ds_gen_3
+3_4_Energy_Storage_Y2024.xlsx,Operable,Support T&D Asset,support_td
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Utility ID,utility_id
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Utility Name,utility_name
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Plant Code,plant_id
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Plant Name,plant_name
+3_4_Energy_Storage_Y2024.xlsx,Proposed,State,state
+3_4_Energy_Storage_Y2024.xlsx,Proposed,County,county
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Generator ID,gen_id
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Status,status
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Technology,technology
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Sector Name,sector_name
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Current Month,planned_month
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Current Year,planned_year
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Load Following,uc_load_following
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2024.xlsx,Proposed,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Backup Power,uc_backup
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2024.xlsx,Proposed,AC Coupled,cpl_ac
+3_4_Energy_Storage_Y2024.xlsx,Proposed,DC Coupled,cpl_dc
+3_4_Energy_Storage_Y2024.xlsx,Proposed,DC Tightly Coupled,cpl_dc_tight
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Independent,cpl_independent
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Direct Support of Another Unit,direct_support
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Direct Support Plant ID 1,ds_plant_1
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Direct Support Gen ID 1,ds_gen_1
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Direct Support Plant ID 2,ds_plant_2
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Direct Support Gen ID 2,ds_gen_2
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Direct Support Plant ID 3,ds_plant_3
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Direct Support Gen ID 3,ds_gen_3
+3_4_Energy_Storage_Y2024.xlsx,Proposed,Support T&D Asset,support_td
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Utility ID,utility_id
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Utility Name,utility_name
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Plant Code,plant_id
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Plant Name,plant_name
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,State,state
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,County,county
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Generator ID,gen_id
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Status,status
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Technology,technology
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Sector Name,sector_name
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Operating Month,operating_month
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Operating Year,operating_year
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Load Following,uc_load_following
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Backup Power,uc_backup
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,AC Coupled,cpl_ac
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,DC Coupled,cpl_dc
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,DC Tightly Coupled,cpl_dc_tight
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Independent,cpl_independent
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Direct Support of Another Unit,direct_support
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Direct Support Plant ID 1,ds_plant_1
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Direct Support Gen ID 1,ds_gen_1
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Direct Support Plant ID 2,ds_plant_2
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Direct Support Gen ID 2,ds_gen_2
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Direct Support Plant ID 3,ds_plant_3
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Direct Support Gen ID 3,ds_gen_3
+3_4_Energy_Storage_Y2024.xlsx,Retired and Canceled,Support T&D Asset,support_td
+3_4_Energy_Storage_Y2025.xlsx,Operable,Utility ID,utility_id
+3_4_Energy_Storage_Y2025.xlsx,Operable,Utility Name,utility_name
+3_4_Energy_Storage_Y2025.xlsx,Operable,Plant Code,plant_id
+3_4_Energy_Storage_Y2025.xlsx,Operable,Plant Name,plant_name
+3_4_Energy_Storage_Y2025.xlsx,Operable,State,state
+3_4_Energy_Storage_Y2025.xlsx,Operable,County,county
+3_4_Energy_Storage_Y2025.xlsx,Operable,Generator ID,gen_id
+3_4_Energy_Storage_Y2025.xlsx,Operable,Status,status
+3_4_Energy_Storage_Y2025.xlsx,Operable,Technology,technology
+3_4_Energy_Storage_Y2025.xlsx,Operable,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2025.xlsx,Operable,Sector Name,sector_name
+3_4_Energy_Storage_Y2025.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2025.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2025.xlsx,Operable,Operating Month,operating_month
+3_4_Energy_Storage_Y2025.xlsx,Operable,Operating Year,operating_year
+3_4_Energy_Storage_Y2025.xlsx,Operable,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2025.xlsx,Operable,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2025.xlsx,Operable,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2025.xlsx,Operable,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2025.xlsx,Operable,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2025.xlsx,Operable,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2025.xlsx,Operable,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2025.xlsx,Operable,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2025.xlsx,Operable,Load Following,uc_load_following
+3_4_Energy_Storage_Y2025.xlsx,Operable,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2025.xlsx,Operable,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2025.xlsx,Operable,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2025.xlsx,Operable,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2025.xlsx,Operable,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2025.xlsx,Operable,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2025.xlsx,Operable,Backup Power,uc_backup
+3_4_Energy_Storage_Y2025.xlsx,Operable,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2025.xlsx,Operable,AC Coupled,cpl_ac
+3_4_Energy_Storage_Y2025.xlsx,Operable,DC Coupled,cpl_dc
+3_4_Energy_Storage_Y2025.xlsx,Operable,DC Tightly Coupled,cpl_dc_tight
+3_4_Energy_Storage_Y2025.xlsx,Operable,Independent,cpl_independent
+3_4_Energy_Storage_Y2025.xlsx,Operable,Direct Support of Another Unit,direct_support
+3_4_Energy_Storage_Y2025.xlsx,Operable,Direct Support Plant ID 1,ds_plant_1
+3_4_Energy_Storage_Y2025.xlsx,Operable,Direct Support Gen ID 1,ds_gen_1
+3_4_Energy_Storage_Y2025.xlsx,Operable,Direct Support Plant ID 2,ds_plant_2
+3_4_Energy_Storage_Y2025.xlsx,Operable,Direct Support Gen ID 2,ds_gen_2
+3_4_Energy_Storage_Y2025.xlsx,Operable,Direct Support Plant ID 3,ds_plant_3
+3_4_Energy_Storage_Y2025.xlsx,Operable,Direct Support Gen ID 3,ds_gen_3
+3_4_Energy_Storage_Y2025.xlsx,Operable,Support T&D Asset,support_td
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Utility ID,utility_id
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Utility Name,utility_name
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Plant Code,plant_id
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Plant Name,plant_name
+3_4_Energy_Storage_Y2025.xlsx,Proposed,State,state
+3_4_Energy_Storage_Y2025.xlsx,Proposed,County,county
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Generator ID,gen_id
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Status,status
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Technology,technology
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Sector Name,sector_name
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Current Month,planned_month
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Current Year,planned_year
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Load Following,uc_load_following
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2025.xlsx,Proposed,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Backup Power,uc_backup
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2025.xlsx,Proposed,AC Coupled,cpl_ac
+3_4_Energy_Storage_Y2025.xlsx,Proposed,DC Coupled,cpl_dc
+3_4_Energy_Storage_Y2025.xlsx,Proposed,DC Tightly Coupled,cpl_dc_tight
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Independent,cpl_independent
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Direct Support of Another Unit,direct_support
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Direct Support Plant ID 1,ds_plant_1
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Direct Support Gen ID 1,ds_gen_1
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Direct Support Plant ID 2,ds_plant_2
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Direct Support Gen ID 2,ds_gen_2
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Direct Support Plant ID 3,ds_plant_3
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Direct Support Gen ID 3,ds_gen_3
+3_4_Energy_Storage_Y2025.xlsx,Proposed,Support T&D Asset,support_td
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Utility ID,utility_id
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Utility Name,utility_name
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Plant Code,plant_id
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Plant Name,plant_name
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,State,state
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,County,county
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Generator ID,gen_id
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Status,status
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Technology,technology
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Sector Name,sector_name
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Operating Month,operating_month
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Operating Year,operating_year
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Nameplate Energy Capacity (MWh),energy_mwh
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Maximum Charge Rate (MW),max_charge_mw
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Maximum Discharge Rate (MW),max_discharge_mw
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Storage Technology 1,storage_tech_1
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Storage Technology 2,storage_tech_2
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Storage Enclosure Type,enclosure
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Arbitrage,uc_arbitrage
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Frequency Regulation,uc_freq_reg
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Load Following,uc_load_following
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Ramping / Spinning Reserve,uc_ramping_spin
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Co-Located Renewable Firming,uc_renewable_firming
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Transmission and Distribution Deferral,uc_td_deferral
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,System Peak Shaving,uc_peak_shaving
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Load Management,uc_load_mgmt
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Voltage or Reactive Power Support,uc_voltage
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Backup Power,uc_backup
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Excess Wind and Solar Generation,uc_excess_wind_solar
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,AC Coupled,cpl_ac
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,DC Coupled,cpl_dc
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,DC Tightly Coupled,cpl_dc_tight
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Independent,cpl_independent
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Direct Support of Another Unit,direct_support
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Direct Support Plant ID 1,ds_plant_1
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Direct Support Gen ID 1,ds_gen_1
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Direct Support Plant ID 2,ds_plant_2
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Direct Support Gen ID 2,ds_gen_2
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Direct Support Plant ID 3,ds_plant_3
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Direct Support Gen ID 3,ds_gen_3
+3_4_Energy_Storage_Y2025.xlsx,Retired and Canceled,Support T&D Asset,support_td
+PlantY2010.xls,PlantY2010,UTILITY_ID,utility_id
+PlantY2010.xls,PlantY2010,PLANT_CODE,plant_id
+PlantY2010.xls,PlantY2010,PLANT_NAME,plant_name
+PlantY2010.xls,PlantY2010,COUNTY,county
+PlantY2010.xls,PlantY2010,STATE,state
+PlantY2010.xls,PlantY2010,NERC,nerc_region
+PlantY2010.xls,PlantY2010,SECTOR_NAME,sector_name
+Plant.xlsx,plant2011,UTILITY_ID,utility_id
+Plant.xlsx,plant2011,PLANT_CODE,plant_id
+Plant.xlsx,plant2011,PLANT_NAME,plant_name
+Plant.xlsx,plant2011,COUNTY,county
+Plant.xlsx,plant2011,STATE,state
+Plant.xlsx,plant2011,NERC,nerc_region
+Plant.xlsx,plant2011,SECTOR_NAME,sector_name
+PlantY2012.xlsx,plant2012,Utility ID,utility_id
+PlantY2012.xlsx,plant2012,Plant Code,plant_id
+PlantY2012.xlsx,plant2012,Plant Name,plant_name
+PlantY2012.xlsx,plant2012,County,county
+PlantY2012.xlsx,plant2012,State,state
+PlantY2012.xlsx,plant2012,NERC Region,nerc_region
+PlantY2012.xlsx,plant2012,Sector Name,sector_name
+PlantY2012.xlsx,plant2012,Latitude,latitude
+PlantY2012.xlsx,plant2012,Longitude,longitude
+2___Plant_Y2013.xlsx,Plant,Utility ID,utility_id
+2___Plant_Y2013.xlsx,Plant,Utility Name,utility_name
+2___Plant_Y2013.xlsx,Plant,Plant Code,plant_id
+2___Plant_Y2013.xlsx,Plant,Plant Name,plant_name
+2___Plant_Y2013.xlsx,Plant,State,state
+2___Plant_Y2013.xlsx,Plant,County,county
+2___Plant_Y2013.xlsx,Plant,Latitude,latitude
+2___Plant_Y2013.xlsx,Plant,Longitude,longitude
+2___Plant_Y2013.xlsx,Plant,NERC Region,nerc_region
+2___Plant_Y2013.xlsx,Plant,Balancing Authority Code,ba_code
+2___Plant_Y2013.xlsx,Plant,Balancing Authority Name,ba_name
+2___Plant_Y2013.xlsx,Plant,Sector Name,sector_name
+2___Plant_Y2014.xlsx,Plant,Utility ID,utility_id
+2___Plant_Y2014.xlsx,Plant,Utility Name,utility_name
+2___Plant_Y2014.xlsx,Plant,Plant Code,plant_id
+2___Plant_Y2014.xlsx,Plant,Plant Name,plant_name
+2___Plant_Y2014.xlsx,Plant,State,state
+2___Plant_Y2014.xlsx,Plant,County,county
+2___Plant_Y2014.xlsx,Plant,Latitude,latitude
+2___Plant_Y2014.xlsx,Plant,Longitude,longitude
+2___Plant_Y2014.xlsx,Plant,NERC Region,nerc_region
+2___Plant_Y2014.xlsx,Plant,Balancing Authority Code,ba_code
+2___Plant_Y2014.xlsx,Plant,Balancing Authority Name,ba_name
+2___Plant_Y2014.xlsx,Plant,Sector Name,sector_name
+2___Plant_Y2015.xlsx,Plant,Utility ID,utility_id
+2___Plant_Y2015.xlsx,Plant,Utility Name,utility_name
+2___Plant_Y2015.xlsx,Plant,Plant Code,plant_id
+2___Plant_Y2015.xlsx,Plant,Plant Name,plant_name
+2___Plant_Y2015.xlsx,Plant,State,state
+2___Plant_Y2015.xlsx,Plant,County,county
+2___Plant_Y2015.xlsx,Plant,Latitude,latitude
+2___Plant_Y2015.xlsx,Plant,Longitude,longitude
+2___Plant_Y2015.xlsx,Plant,NERC Region,nerc_region
+2___Plant_Y2015.xlsx,Plant,Balancing Authority Code,ba_code
+2___Plant_Y2015.xlsx,Plant,Balancing Authority Name,ba_name
+2___Plant_Y2015.xlsx,Plant,Sector Name,sector_name
+2___Plant_Y2016.xlsx,Plant,Utility ID,utility_id
+2___Plant_Y2016.xlsx,Plant,Utility Name,utility_name
+2___Plant_Y2016.xlsx,Plant,Plant Code,plant_id
+2___Plant_Y2016.xlsx,Plant,Plant Name,plant_name
+2___Plant_Y2016.xlsx,Plant,State,state
+2___Plant_Y2016.xlsx,Plant,County,county
+2___Plant_Y2016.xlsx,Plant,Latitude,latitude
+2___Plant_Y2016.xlsx,Plant,Longitude,longitude
+2___Plant_Y2016.xlsx,Plant,NERC Region,nerc_region
+2___Plant_Y2016.xlsx,Plant,Balancing Authority Code,ba_code
+2___Plant_Y2016.xlsx,Plant,Balancing Authority Name,ba_name
+2___Plant_Y2016.xlsx,Plant,Sector Name,sector_name
+2___Plant_Y2017.xlsx,Plant,Utility ID,utility_id
+2___Plant_Y2017.xlsx,Plant,Utility Name,utility_name
+2___Plant_Y2017.xlsx,Plant,Plant Code,plant_id
+2___Plant_Y2017.xlsx,Plant,Plant Name,plant_name
+2___Plant_Y2017.xlsx,Plant,State,state
+2___Plant_Y2017.xlsx,Plant,County,county
+2___Plant_Y2017.xlsx,Plant,Latitude,latitude
+2___Plant_Y2017.xlsx,Plant,Longitude,longitude
+2___Plant_Y2017.xlsx,Plant,NERC Region,nerc_region
+2___Plant_Y2017.xlsx,Plant,Balancing Authority Code,ba_code
+2___Plant_Y2017.xlsx,Plant,Balancing Authority Name,ba_name
+2___Plant_Y2017.xlsx,Plant,Sector Name,sector_name
+2___Plant_Y2018.xlsx,Plant,Utility ID,utility_id
+2___Plant_Y2018.xlsx,Plant,Utility Name,utility_name
+2___Plant_Y2018.xlsx,Plant,Plant Code,plant_id
+2___Plant_Y2018.xlsx,Plant,Plant Name,plant_name
+2___Plant_Y2018.xlsx,Plant,State,state
+2___Plant_Y2018.xlsx,Plant,County,county
+2___Plant_Y2018.xlsx,Plant,Latitude,latitude
+2___Plant_Y2018.xlsx,Plant,Longitude,longitude
+2___Plant_Y2018.xlsx,Plant,NERC Region,nerc_region
+2___Plant_Y2018.xlsx,Plant,Balancing Authority Code,ba_code
+2___Plant_Y2018.xlsx,Plant,Balancing Authority Name,ba_name
+2___Plant_Y2018.xlsx,Plant,Sector Name,sector_name
+2___Plant_Y2019.xlsx,Plant,Utility ID,utility_id
+2___Plant_Y2019.xlsx,Plant,Utility Name,utility_name
+2___Plant_Y2019.xlsx,Plant,Plant Code,plant_id
+2___Plant_Y2019.xlsx,Plant,Plant Name,plant_name
+2___Plant_Y2019.xlsx,Plant,State,state
+2___Plant_Y2019.xlsx,Plant,County,county
+2___Plant_Y2019.xlsx,Plant,Latitude,latitude
+2___Plant_Y2019.xlsx,Plant,Longitude,longitude
+2___Plant_Y2019.xlsx,Plant,NERC Region,nerc_region
+2___Plant_Y2019.xlsx,Plant,Balancing Authority Code,ba_code
+2___Plant_Y2019.xlsx,Plant,Balancing Authority Name,ba_name
+2___Plant_Y2019.xlsx,Plant,Sector Name,sector_name
+2___Plant_Y2020.xlsx,Plant,Utility ID,utility_id
+2___Plant_Y2020.xlsx,Plant,Utility Name,utility_name
+2___Plant_Y2020.xlsx,Plant,Plant Code,plant_id
+2___Plant_Y2020.xlsx,Plant,Plant Name,plant_name
+2___Plant_Y2020.xlsx,Plant,State,state
+2___Plant_Y2020.xlsx,Plant,County,county
+2___Plant_Y2020.xlsx,Plant,Latitude,latitude
+2___Plant_Y2020.xlsx,Plant,Longitude,longitude
+2___Plant_Y2020.xlsx,Plant,NERC Region,nerc_region
+2___Plant_Y2020.xlsx,Plant,Balancing Authority Code,ba_code
+2___Plant_Y2020.xlsx,Plant,Balancing Authority Name,ba_name
+2___Plant_Y2020.xlsx,Plant,Sector Name,sector_name
+2___Plant_Y2021.xlsx,Plant,Utility ID,utility_id
+2___Plant_Y2021.xlsx,Plant,Utility Name,utility_name
+2___Plant_Y2021.xlsx,Plant,Plant Code,plant_id
+2___Plant_Y2021.xlsx,Plant,Plant Name,plant_name
+2___Plant_Y2021.xlsx,Plant,State,state
+2___Plant_Y2021.xlsx,Plant,County,county
+2___Plant_Y2021.xlsx,Plant,Latitude,latitude
+2___Plant_Y2021.xlsx,Plant,Longitude,longitude
+2___Plant_Y2021.xlsx,Plant,NERC Region,nerc_region
+2___Plant_Y2021.xlsx,Plant,Balancing Authority Code,ba_code
+2___Plant_Y2021.xlsx,Plant,Balancing Authority Name,ba_name
+2___Plant_Y2021.xlsx,Plant,Sector Name,sector_name
+2___Plant_Y2022.xlsx,Plant,Utility ID,utility_id
+2___Plant_Y2022.xlsx,Plant,Utility Name,utility_name
+2___Plant_Y2022.xlsx,Plant,Plant Code,plant_id
+2___Plant_Y2022.xlsx,Plant,Plant Name,plant_name
+2___Plant_Y2022.xlsx,Plant,State,state
+2___Plant_Y2022.xlsx,Plant,County,county
+2___Plant_Y2022.xlsx,Plant,Latitude,latitude
+2___Plant_Y2022.xlsx,Plant,Longitude,longitude
+2___Plant_Y2022.xlsx,Plant,NERC Region,nerc_region
+2___Plant_Y2022.xlsx,Plant,Balancing Authority Code,ba_code
+2___Plant_Y2022.xlsx,Plant,Balancing Authority Name,ba_name
+2___Plant_Y2022.xlsx,Plant,Sector Name,sector_name
+2___Plant_Y2023.xlsx,Plant,Utility ID,utility_id
+2___Plant_Y2023.xlsx,Plant,Utility Name,utility_name
+2___Plant_Y2023.xlsx,Plant,Plant Code,plant_id
+2___Plant_Y2023.xlsx,Plant,Plant Name,plant_name
+2___Plant_Y2023.xlsx,Plant,State,state
+2___Plant_Y2023.xlsx,Plant,County,county
+2___Plant_Y2023.xlsx,Plant,Latitude,latitude
+2___Plant_Y2023.xlsx,Plant,Longitude,longitude
+2___Plant_Y2023.xlsx,Plant,NERC Region,nerc_region
+2___Plant_Y2023.xlsx,Plant,Balancing Authority Code,ba_code
+2___Plant_Y2023.xlsx,Plant,Balancing Authority Name,ba_name
+2___Plant_Y2023.xlsx,Plant,Sector Name,sector_name
+2___Plant_Y2024.xlsx,Plant,Utility ID,utility_id
+2___Plant_Y2024.xlsx,Plant,Utility Name,utility_name
+2___Plant_Y2024.xlsx,Plant,Plant Code,plant_id
+2___Plant_Y2024.xlsx,Plant,Plant Name,plant_name
+2___Plant_Y2024.xlsx,Plant,State,state
+2___Plant_Y2024.xlsx,Plant,County,county
+2___Plant_Y2024.xlsx,Plant,Latitude,latitude
+2___Plant_Y2024.xlsx,Plant,Longitude,longitude
+2___Plant_Y2024.xlsx,Plant,NERC Region,nerc_region
+2___Plant_Y2024.xlsx,Plant,Balancing Authority Code,ba_code
+2___Plant_Y2024.xlsx,Plant,Balancing Authority Name,ba_name
+2___Plant_Y2024.xlsx,Plant,Sector Name,sector_name
+2___Plant_Y2025.xlsx,Plant,Utility ID,utility_id
+2___Plant_Y2025.xlsx,Plant,Utility Name,utility_name
+2___Plant_Y2025.xlsx,Plant,Plant Code,plant_id
+2___Plant_Y2025.xlsx,Plant,Plant Name,plant_name
+2___Plant_Y2025.xlsx,Plant,State,state
+2___Plant_Y2025.xlsx,Plant,County,county
+2___Plant_Y2025.xlsx,Plant,Latitude,latitude
+2___Plant_Y2025.xlsx,Plant,Longitude,longitude
+2___Plant_Y2025.xlsx,Plant,NERC Region,nerc_region
+2___Plant_Y2025.xlsx,Plant,Balancing Authority Code,ba_code
+2___Plant_Y2025.xlsx,Plant,Balancing Authority Name,ba_name
+2___Plant_Y2025.xlsx,Plant,Sector Name,sector_name
+OwnerY2010.xls,OwnerY2010,UTILITY_ID,utility_id
+OwnerY2010.xls,OwnerY2010,UTILITY_NAME,utility_name
+OwnerY2010.xls,OwnerY2010,PLANT_CODE,plant_id
+OwnerY2010.xls,OwnerY2010,PLANT_NAME,plant_name
+OwnerY2010.xls,OwnerY2010,STATE,state
+OwnerY2010.xls,OwnerY2010,GENERATOR_ID,gen_id
+OwnerY2010.xls,OwnerY2010,STATUS,status
+OwnerY2010.xls,OwnerY2010,OWNERSHIP_ID,owner_id
+OwnerY2010.xls,OwnerY2010,OWNER_NAME,owner_name
+OwnerY2010.xls,OwnerY2010,PERCENT_OWNED,pct_owned
+OwnershipY2011.xlsx,ownership2011,UTILITY_ID,utility_id
+OwnershipY2011.xlsx,ownership2011,UTILITY_NAME,utility_name
+OwnershipY2011.xlsx,ownership2011,PLANT_CODE,plant_id
+OwnershipY2011.xlsx,ownership2011,PLANT_NAME,plant_name
+OwnershipY2011.xlsx,ownership2011,STATE,state
+OwnershipY2011.xlsx,ownership2011,GENERATOR_ID,gen_id
+OwnershipY2011.xlsx,ownership2011,STATUS,status
+OwnershipY2011.xlsx,ownership2011,OWNERSHIP_ID,owner_id
+OwnershipY2011.xlsx,ownership2011,OWNER_NAME,owner_name
+OwnershipY2011.xlsx,ownership2011,PERCENT_OWNED,pct_owned
+OwnerY2012.xlsx,ownership2012,Utility ID,utility_id
+OwnerY2012.xlsx,ownership2012,Utility Name,utility_name
+OwnerY2012.xlsx,ownership2012,Plant Code,plant_id
+OwnerY2012.xlsx,ownership2012,Plant Name,plant_name
+OwnerY2012.xlsx,ownership2012,State,state
+OwnerY2012.xlsx,ownership2012,Generator ID,gen_id
+OwnerY2012.xlsx,ownership2012,Status,status
+OwnerY2012.xlsx,ownership2012,Ownership ID,owner_id
+OwnerY2012.xlsx,ownership2012,Owner Name,owner_name
+OwnerY2012.xlsx,ownership2012,Percent Owned,pct_owned
+4___Owner_Y2013.xlsx,Ownership,Utility ID,utility_id
+4___Owner_Y2013.xlsx,Ownership,Utility Name,utility_name
+4___Owner_Y2013.xlsx,Ownership,Plant Code,plant_id
+4___Owner_Y2013.xlsx,Ownership,Plant Name,plant_name
+4___Owner_Y2013.xlsx,Ownership,State,state
+4___Owner_Y2013.xlsx,Ownership,Generator ID,gen_id
+4___Owner_Y2013.xlsx,Ownership,Status,status
+4___Owner_Y2013.xlsx,Ownership,Owner Name,owner_name
+4___Owner_Y2013.xlsx,Ownership,Ownership ID,owner_id
+4___Owner_Y2013.xlsx,Ownership,Percent Owned,pct_owned
+4___Owner_Y2014.xlsx,Ownership,Utility ID,utility_id
+4___Owner_Y2014.xlsx,Ownership,Utility Name,utility_name
+4___Owner_Y2014.xlsx,Ownership,Plant Code,plant_id
+4___Owner_Y2014.xlsx,Ownership,Plant Name,plant_name
+4___Owner_Y2014.xlsx,Ownership,State,state
+4___Owner_Y2014.xlsx,Ownership,Generator ID,gen_id
+4___Owner_Y2014.xlsx,Ownership,Status,status
+4___Owner_Y2014.xlsx,Ownership,Owner Name,owner_name
+4___Owner_Y2014.xlsx,Ownership,Ownership ID,owner_id
+4___Owner_Y2014.xlsx,Ownership,Percent Owned,pct_owned
+4___Owner_Y2015.xlsx,Ownership,Utility ID,utility_id
+4___Owner_Y2015.xlsx,Ownership,Utility Name,utility_name
+4___Owner_Y2015.xlsx,Ownership,Plant Code,plant_id
+4___Owner_Y2015.xlsx,Ownership,Plant Name,plant_name
+4___Owner_Y2015.xlsx,Ownership,State,state
+4___Owner_Y2015.xlsx,Ownership,Generator ID,gen_id
+4___Owner_Y2015.xlsx,Ownership,Status,status
+4___Owner_Y2015.xlsx,Ownership,Owner Name,owner_name
+4___Owner_Y2015.xlsx,Ownership,Ownership ID,owner_id
+4___Owner_Y2015.xlsx,Ownership,Percent Owned,pct_owned
+4___Owner_Y2016.xlsx,Ownership,Utility ID,utility_id
+4___Owner_Y2016.xlsx,Ownership,Utility Name,utility_name
+4___Owner_Y2016.xlsx,Ownership,Plant Code,plant_id
+4___Owner_Y2016.xlsx,Ownership,Plant Name,plant_name
+4___Owner_Y2016.xlsx,Ownership,State,state
+4___Owner_Y2016.xlsx,Ownership,Generator ID,gen_id
+4___Owner_Y2016.xlsx,Ownership,Status,status
+4___Owner_Y2016.xlsx,Ownership,Owner Name,owner_name
+4___Owner_Y2016.xlsx,Ownership,Ownership ID,owner_id
+4___Owner_Y2016.xlsx,Ownership,Percent Owned,pct_owned
+4___Owner_Y2017.xlsx,Ownership,Utility ID,utility_id
+4___Owner_Y2017.xlsx,Ownership,Utility Name,utility_name
+4___Owner_Y2017.xlsx,Ownership,Plant Code,plant_id
+4___Owner_Y2017.xlsx,Ownership,Plant Name,plant_name
+4___Owner_Y2017.xlsx,Ownership,State,state
+4___Owner_Y2017.xlsx,Ownership,Generator ID,gen_id
+4___Owner_Y2017.xlsx,Ownership,Status,status
+4___Owner_Y2017.xlsx,Ownership,Owner Name,owner_name
+4___Owner_Y2017.xlsx,Ownership,Ownership ID,owner_id
+4___Owner_Y2017.xlsx,Ownership,Percent Owned,pct_owned
+4___Owner_Y2018.xlsx,Ownership,Utility ID,utility_id
+4___Owner_Y2018.xlsx,Ownership,Utility Name,utility_name
+4___Owner_Y2018.xlsx,Ownership,Plant Code,plant_id
+4___Owner_Y2018.xlsx,Ownership,Plant Name,plant_name
+4___Owner_Y2018.xlsx,Ownership,State,state
+4___Owner_Y2018.xlsx,Ownership,Generator ID,gen_id
+4___Owner_Y2018.xlsx,Ownership,Status,status
+4___Owner_Y2018.xlsx,Ownership,Owner Name,owner_name
+4___Owner_Y2018.xlsx,Ownership,Ownership ID,owner_id
+4___Owner_Y2018.xlsx,Ownership,Percent Owned,pct_owned
+4___Owner_Y2019.xlsx,Ownership,Utility ID,utility_id
+4___Owner_Y2019.xlsx,Ownership,Utility Name,utility_name
+4___Owner_Y2019.xlsx,Ownership,Plant Code,plant_id
+4___Owner_Y2019.xlsx,Ownership,Plant Name,plant_name
+4___Owner_Y2019.xlsx,Ownership,State,state
+4___Owner_Y2019.xlsx,Ownership,Generator ID,gen_id
+4___Owner_Y2019.xlsx,Ownership,Status,status
+4___Owner_Y2019.xlsx,Ownership,Owner Name,owner_name
+4___Owner_Y2019.xlsx,Ownership,Ownership ID,owner_id
+4___Owner_Y2019.xlsx,Ownership,Percent Owned,pct_owned
+4___Owner_Y2020.xlsx,Ownership,Utility ID,utility_id
+4___Owner_Y2020.xlsx,Ownership,Utility Name,utility_name
+4___Owner_Y2020.xlsx,Ownership,Plant Code,plant_id
+4___Owner_Y2020.xlsx,Ownership,Plant Name,plant_name
+4___Owner_Y2020.xlsx,Ownership,State,state
+4___Owner_Y2020.xlsx,Ownership,Generator ID,gen_id
+4___Owner_Y2020.xlsx,Ownership,Status,status
+4___Owner_Y2020.xlsx,Ownership,Owner Name,owner_name
+4___Owner_Y2020.xlsx,Ownership,Ownership ID,owner_id
+4___Owner_Y2020.xlsx,Ownership,Percent Owned,pct_owned
+4___Owner_Y2021.xlsx,Ownership,Utility ID,utility_id
+4___Owner_Y2021.xlsx,Ownership,Utility Name,utility_name
+4___Owner_Y2021.xlsx,Ownership,Plant Code,plant_id
+4___Owner_Y2021.xlsx,Ownership,Plant Name,plant_name
+4___Owner_Y2021.xlsx,Ownership,State,state
+4___Owner_Y2021.xlsx,Ownership,Generator ID,gen_id
+4___Owner_Y2021.xlsx,Ownership,Status,status
+4___Owner_Y2021.xlsx,Ownership,Owner Name,owner_name
+4___Owner_Y2021.xlsx,Ownership,Ownership ID,owner_id
+4___Owner_Y2021.xlsx,Ownership,Percent Owned,pct_owned
+4___Owner_Y2022.xlsx,Ownership,Utility ID,utility_id
+4___Owner_Y2022.xlsx,Ownership,Utility Name,utility_name
+4___Owner_Y2022.xlsx,Ownership,Plant Code,plant_id
+4___Owner_Y2022.xlsx,Ownership,Plant Name,plant_name
+4___Owner_Y2022.xlsx,Ownership,State,state
+4___Owner_Y2022.xlsx,Ownership,Generator ID,gen_id
+4___Owner_Y2022.xlsx,Ownership,Status,status
+4___Owner_Y2022.xlsx,Ownership,Owner Name,owner_name
+4___Owner_Y2022.xlsx,Ownership,Ownership ID,owner_id
+4___Owner_Y2022.xlsx,Ownership,Percent Owned,pct_owned
+4___Owner_Y2023.xlsx,Ownership,Utility ID,utility_id
+4___Owner_Y2023.xlsx,Ownership,Utility Name,utility_name
+4___Owner_Y2023.xlsx,Ownership,Plant Code,plant_id
+4___Owner_Y2023.xlsx,Ownership,Plant Name,plant_name
+4___Owner_Y2023.xlsx,Ownership,State,state
+4___Owner_Y2023.xlsx,Ownership,Generator ID,gen_id
+4___Owner_Y2023.xlsx,Ownership,Status,status
+4___Owner_Y2023.xlsx,Ownership,Owner Name,owner_name
+4___Owner_Y2023.xlsx,Ownership,Ownership ID,owner_id
+4___Owner_Y2023.xlsx,Ownership,Percent Owned,pct_owned
+4___Owner_Y2024.xlsx,Ownership,Utility ID,utility_id
+4___Owner_Y2024.xlsx,Ownership,Utility Name,utility_name
+4___Owner_Y2024.xlsx,Ownership,Plant Code,plant_id
+4___Owner_Y2024.xlsx,Ownership,Plant Name,plant_name
+4___Owner_Y2024.xlsx,Ownership,State,state
+4___Owner_Y2024.xlsx,Ownership,Generator ID,gen_id
+4___Owner_Y2024.xlsx,Ownership,Status,status
+4___Owner_Y2024.xlsx,Ownership,Owner Name,owner_name
+4___Owner_Y2024.xlsx,Ownership,Ownership ID,owner_id
+4___Owner_Y2024.xlsx,Ownership,Percent Owned,pct_owned
+4___Owner_Y2025.xlsx,Ownership,Utility ID,utility_id
+4___Owner_Y2025.xlsx,Ownership,Utility Name,utility_name
+4___Owner_Y2025.xlsx,Ownership,Plant Code,plant_id
+4___Owner_Y2025.xlsx,Ownership,Plant Name,plant_name
+4___Owner_Y2025.xlsx,Ownership,State,state
+4___Owner_Y2025.xlsx,Ownership,Generator ID,gen_id
+4___Owner_Y2025.xlsx,Ownership,Status,status
+4___Owner_Y2025.xlsx,Ownership,Owner Name,owner_name
+4___Owner_Y2025.xlsx,Ownership,Ownership ID,owner_id
+4___Owner_Y2025.xlsx,Ownership,Percent Owned,pct_owned
+GeneratorsY2010.xls,Exist,UTILITY_ID,utility_id
+GeneratorsY2010.xls,Exist,UTILITY_NAME,utility_name
+GeneratorsY2010.xls,Exist,PLANT_CODE,plant_id
+GeneratorsY2010.xls,Exist,PLANT_NAME,plant_name
+GeneratorsY2010.xls,Exist,STATE,state
+GeneratorsY2010.xls,Exist,COUNTY,county
+GeneratorsY2010.xls,Exist,GENERATOR_ID,gen_id
+GeneratorsY2010.xls,Exist,PRIME_MOVER,prime_mover
+GeneratorsY2010.xls,Exist,STATUS,status
+GeneratorsY2010.xls,Exist,NAMEPLATE,nameplate_mw
+GeneratorsY2010.xls,Exist,SUMMER_CAPABILITY,summer_mw
+GeneratorsY2010.xls,Exist,OPERATING_MONTH,operating_month
+GeneratorsY2010.xls,Exist,OPERATING_YEAR,operating_year
+GeneratorsY2010.xls,Exist,ENERGY_SOURCE_1,energy_source_1
+GeneratorsY2010.xls,Exist,OWNERSHIP,ownership
+GeneratorsY2010.xls,Exist,SECTOR_NAME,sector_name
+GeneratorsY2010.xls,Prop,UTILITY_ID,utility_id
+GeneratorsY2010.xls,Prop,UTILITY_NAME,utility_name
+GeneratorsY2010.xls,Prop,PLANT_CODE,plant_id
+GeneratorsY2010.xls,Prop,PLANT_NAME,plant_name
+GeneratorsY2010.xls,Prop,STATE,state
+GeneratorsY2010.xls,Prop,COUNTY,county
+GeneratorsY2010.xls,Prop,GENERATOR_ID,gen_id
+GeneratorsY2010.xls,Prop,PRIME_MOVER,prime_mover
+GeneratorsY2010.xls,Prop,STATUS,status
+GeneratorsY2010.xls,Prop,NAMEPLATE,nameplate_mw
+GeneratorsY2010.xls,Prop,SUMMER_CAPABILITY,summer_mw
+GeneratorsY2010.xls,Prop,CURRENT_MONTH,planned_month
+GeneratorsY2010.xls,Prop,CURRENT_YEAR,planned_year
+GeneratorsY2010.xls,Prop,ENERGY_SOURCE_1,energy_source_1
+GeneratorsY2010.xls,Prop,OWNERSHIP,ownership
+GeneratorsY2010.xls,Prop,SECTOR_NAME,sector_name
+GeneratorsY2010.xls,Ret_IP,UTILITY_ID,utility_id
+GeneratorsY2010.xls,Ret_IP,UTILITY_NAME,utility_name
+GeneratorsY2010.xls,Ret_IP,PLANT_CODE,plant_id
+GeneratorsY2010.xls,Ret_IP,PLANT_NAME,plant_name
+GeneratorsY2010.xls,Ret_IP,STATE,state
+GeneratorsY2010.xls,Ret_IP,COUNTY,county
+GeneratorsY2010.xls,Ret_IP,GENERATOR_ID,gen_id
+GeneratorsY2010.xls,Ret_IP,PRIME_MOVER,prime_mover
+GeneratorsY2010.xls,Ret_IP,STATUS,status
+GeneratorsY2010.xls,Ret_IP,NAMEPLATE,nameplate_mw
+GeneratorsY2010.xls,Ret_IP,SUMMER_CAPABILITY,summer_mw
+GeneratorsY2010.xls,Ret_IP,OPERATING_MONTH,operating_month
+GeneratorsY2010.xls,Ret_IP,OPERATING_YEAR,operating_year
+GeneratorsY2010.xls,Ret_IP,RETIREMENT_MONTH,retirement_month
+GeneratorsY2010.xls,Ret_IP,RETIREMENT_YEAR,retirement_year
+GeneratorsY2010.xls,Ret_IP,ENERGY_SOURCE_1,energy_source_1
+GeneratorsY2010.xls,Ret_IP,OWNERSHIP,ownership
+GeneratorsY2010.xls,Ret_IP,SECTOR_NAME,sector_name
+GeneratorY2011.xlsx,operable,UTILITY_ID,utility_id
+GeneratorY2011.xlsx,operable,UTILITY_NAME,utility_name
+GeneratorY2011.xlsx,operable,PLANT_CODE,plant_id
+GeneratorY2011.xlsx,operable,PLANT_NAME,plant_name
+GeneratorY2011.xlsx,operable,STATE,state
+GeneratorY2011.xlsx,operable,COUNTY,county
+GeneratorY2011.xlsx,operable,GENERATOR_ID,gen_id
+GeneratorY2011.xlsx,operable,PRIME_MOVER,prime_mover
+GeneratorY2011.xlsx,operable,STATUS,status
+GeneratorY2011.xlsx,operable,NAMEPLATE,nameplate_mw
+GeneratorY2011.xlsx,operable,SUMMER_CAPABILITY,summer_mw
+GeneratorY2011.xlsx,operable,OPERATING_MONTH,operating_month
+GeneratorY2011.xlsx,operable,OPERATING_YEAR,operating_year
+GeneratorY2011.xlsx,operable,ENERGY_SOURCE_1,energy_source_1
+GeneratorY2011.xlsx,operable,OWNERSHIP,ownership
+GeneratorY2011.xlsx,operable,SECTOR_NAME,sector_name
+GeneratorY2011.xlsx,proposed,UTILITY_ID,utility_id
+GeneratorY2011.xlsx,proposed,UTILITY_NAME,utility_name
+GeneratorY2011.xlsx,proposed,PLANT_CODE,plant_id
+GeneratorY2011.xlsx,proposed,PLANT_NAME,plant_name
+GeneratorY2011.xlsx,proposed,STATE,state
+GeneratorY2011.xlsx,proposed,COUNTY,county
+GeneratorY2011.xlsx,proposed,GENERATOR_ID,gen_id
+GeneratorY2011.xlsx,proposed,PRIME_MOVER,prime_mover
+GeneratorY2011.xlsx,proposed,STATUS,status
+GeneratorY2011.xlsx,proposed,NAMEPLATE,nameplate_mw
+GeneratorY2011.xlsx,proposed,SUMMER_CAPABILITY,summer_mw
+GeneratorY2011.xlsx,proposed,CURRENT_MONTH,planned_month
+GeneratorY2011.xlsx,proposed,CURRENT_YEAR,planned_year
+GeneratorY2011.xlsx,proposed,ENERGY_SOURCE_1,energy_source_1
+GeneratorY2011.xlsx,proposed,OWNERSHIP,ownership
+GeneratorY2011.xlsx,proposed,SECTOR_NAME,sector_name
+GeneratorY2011.xlsx,retired & canceled,UTILITY_ID,utility_id
+GeneratorY2011.xlsx,retired & canceled,UTILITY_NAME,utility_name
+GeneratorY2011.xlsx,retired & canceled,PLANT_CODE,plant_id
+GeneratorY2011.xlsx,retired & canceled,PLANT_NAME,plant_name
+GeneratorY2011.xlsx,retired & canceled,STATE,state
+GeneratorY2011.xlsx,retired & canceled,COUNTY,county
+GeneratorY2011.xlsx,retired & canceled,GENERATOR_ID,gen_id
+GeneratorY2011.xlsx,retired & canceled,PRIME_MOVER,prime_mover
+GeneratorY2011.xlsx,retired & canceled,STATUS,status
+GeneratorY2011.xlsx,retired & canceled,NAMEPLATE,nameplate_mw
+GeneratorY2011.xlsx,retired & canceled,SUMMER_CAPABILITY,summer_mw
+GeneratorY2011.xlsx,retired & canceled,OPERATING_MONTH,operating_month
+GeneratorY2011.xlsx,retired & canceled,OPERATING_YEAR,operating_year
+GeneratorY2011.xlsx,retired & canceled,RETIREMENT_MONTH,retirement_month
+GeneratorY2011.xlsx,retired & canceled,RETIREMENT_YEAR,retirement_year
+GeneratorY2011.xlsx,retired & canceled,ENERGY_SOURCE_1,energy_source_1
+GeneratorY2011.xlsx,retired & canceled,OWNERSHIP,ownership
+GeneratorY2011.xlsx,retired & canceled,SECTOR_NAME,sector_name
+GeneratorY2012.xlsx,Operable,Utility ID,utility_id
+GeneratorY2012.xlsx,Operable,Utility Name,utility_name
+GeneratorY2012.xlsx,Operable,Plant Code,plant_id
+GeneratorY2012.xlsx,Operable,Plant Name,plant_name
+GeneratorY2012.xlsx,Operable,State,state
+GeneratorY2012.xlsx,Operable,County,county
+GeneratorY2012.xlsx,Operable,Generator ID,gen_id
+GeneratorY2012.xlsx,Operable,Prime Mover,prime_mover
+GeneratorY2012.xlsx,Operable,Status,status
+GeneratorY2012.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+GeneratorY2012.xlsx,Operable,Summer Capacity (MW),summer_mw
+GeneratorY2012.xlsx,Operable,Operating Month,operating_month
+GeneratorY2012.xlsx,Operable,Operating Year,operating_year
+GeneratorY2012.xlsx,Operable,Energy Source 1,energy_source_1
+GeneratorY2012.xlsx,Operable,Ownership,ownership
+GeneratorY2012.xlsx,Operable,Sector Name,sector_name
+GeneratorY2012.xlsx,Proposed,Utility ID,utility_id
+GeneratorY2012.xlsx,Proposed,Utility Name,utility_name
+GeneratorY2012.xlsx,Proposed,Plant Code,plant_id
+GeneratorY2012.xlsx,Proposed,Plant Name,plant_name
+GeneratorY2012.xlsx,Proposed,State,state
+GeneratorY2012.xlsx,Proposed,County,county
+GeneratorY2012.xlsx,Proposed,Generator ID,gen_id
+GeneratorY2012.xlsx,Proposed,Prime Mover,prime_mover
+GeneratorY2012.xlsx,Proposed,Status,status
+GeneratorY2012.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+GeneratorY2012.xlsx,Proposed,Summer Capacity (MW),summer_mw
+GeneratorY2012.xlsx,Proposed,Current Month,planned_month
+GeneratorY2012.xlsx,Proposed,Current Year,planned_year
+GeneratorY2012.xlsx,Proposed,Energy Source 1,energy_source_1
+GeneratorY2012.xlsx,Proposed,Ownership,ownership
+GeneratorY2012.xlsx,Proposed,Sector Name,sector_name
+GeneratorY2012.xlsx,Retired and Canceled,Utility ID,utility_id
+GeneratorY2012.xlsx,Retired and Canceled,Utility Name,utility_name
+GeneratorY2012.xlsx,Retired and Canceled,Plant Code,plant_id
+GeneratorY2012.xlsx,Retired and Canceled,Plant Name,plant_name
+GeneratorY2012.xlsx,Retired and Canceled,State,state
+GeneratorY2012.xlsx,Retired and Canceled,County,county
+GeneratorY2012.xlsx,Retired and Canceled,Generator ID,gen_id
+GeneratorY2012.xlsx,Retired and Canceled,Prime Mover,prime_mover
+GeneratorY2012.xlsx,Retired and Canceled,Status,status
+GeneratorY2012.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+GeneratorY2012.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+GeneratorY2012.xlsx,Retired and Canceled,Operating Month,operating_month
+GeneratorY2012.xlsx,Retired and Canceled,Operating Year,operating_year
+GeneratorY2012.xlsx,Retired and Canceled,Energy Source 1,energy_source_1
+GeneratorY2012.xlsx,Retired and Canceled,Ownership,ownership
+GeneratorY2012.xlsx,Retired and Canceled,Sector Name,sector_name
+GeneratorY2012.xlsx,Retired and Canceled,Retirement Month,retirement_month
+GeneratorY2012.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_1_Generator_Y2013.xlsx,Operable,Utility ID,utility_id
+3_1_Generator_Y2013.xlsx,Operable,Utility Name,utility_name
+3_1_Generator_Y2013.xlsx,Operable,Plant Code,plant_id
+3_1_Generator_Y2013.xlsx,Operable,Plant Name,plant_name
+3_1_Generator_Y2013.xlsx,Operable,State,state
+3_1_Generator_Y2013.xlsx,Operable,County,county
+3_1_Generator_Y2013.xlsx,Operable,Generator ID,gen_id
+3_1_Generator_Y2013.xlsx,Operable,Prime Mover,prime_mover
+3_1_Generator_Y2013.xlsx,Operable,Ownership,ownership
+3_1_Generator_Y2013.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2013.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2013.xlsx,Operable,Status,status
+3_1_Generator_Y2013.xlsx,Operable,Operating Month,operating_month
+3_1_Generator_Y2013.xlsx,Operable,Operating Year,operating_year
+3_1_Generator_Y2013.xlsx,Operable,Sector Name,sector_name
+3_1_Generator_Y2013.xlsx,Operable,Energy Source 1,energy_source_1
+3_1_Generator_Y2013.xlsx,Proposed,Utility ID,utility_id
+3_1_Generator_Y2013.xlsx,Proposed,Utility Name,utility_name
+3_1_Generator_Y2013.xlsx,Proposed,Plant Code,plant_id
+3_1_Generator_Y2013.xlsx,Proposed,Plant Name,plant_name
+3_1_Generator_Y2013.xlsx,Proposed,State,state
+3_1_Generator_Y2013.xlsx,Proposed,County,county
+3_1_Generator_Y2013.xlsx,Proposed,Generator ID,gen_id
+3_1_Generator_Y2013.xlsx,Proposed,Prime Mover,prime_mover
+3_1_Generator_Y2013.xlsx,Proposed,Ownership,ownership
+3_1_Generator_Y2013.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2013.xlsx,Proposed,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2013.xlsx,Proposed,Status,status
+3_1_Generator_Y2013.xlsx,Proposed,Current Month,planned_month
+3_1_Generator_Y2013.xlsx,Proposed,Current Year,planned_year
+3_1_Generator_Y2013.xlsx,Proposed,Sector Name,sector_name
+3_1_Generator_Y2013.xlsx,Proposed,Energy Source 1,energy_source_1
+3_1_Generator_Y2013.xlsx,Retired and Canceled,Utility ID,utility_id
+3_1_Generator_Y2013.xlsx,Retired and Canceled,Utility Name,utility_name
+3_1_Generator_Y2013.xlsx,Retired and Canceled,Plant Code,plant_id
+3_1_Generator_Y2013.xlsx,Retired and Canceled,Plant Name,plant_name
+3_1_Generator_Y2013.xlsx,Retired and Canceled,State,state
+3_1_Generator_Y2013.xlsx,Retired and Canceled,County,county
+3_1_Generator_Y2013.xlsx,Retired and Canceled,Generator ID,gen_id
+3_1_Generator_Y2013.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_1_Generator_Y2013.xlsx,Retired and Canceled,Ownership,ownership
+3_1_Generator_Y2013.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2013.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2013.xlsx,Retired and Canceled,Status,status
+3_1_Generator_Y2013.xlsx,Retired and Canceled,Operating Month,operating_month
+3_1_Generator_Y2013.xlsx,Retired and Canceled,Operating Year,operating_year
+3_1_Generator_Y2013.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_1_Generator_Y2013.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_1_Generator_Y2013.xlsx,Retired and Canceled,Sector Name,sector_name
+3_1_Generator_Y2013.xlsx,Retired and Canceled,Energy Source 1,energy_source_1
+3_1_Generator_Y2014.xlsx,Operable,Utility ID,utility_id
+3_1_Generator_Y2014.xlsx,Operable,Utility Name,utility_name
+3_1_Generator_Y2014.xlsx,Operable,Plant Code,plant_id
+3_1_Generator_Y2014.xlsx,Operable,Plant Name,plant_name
+3_1_Generator_Y2014.xlsx,Operable,State,state
+3_1_Generator_Y2014.xlsx,Operable,County,county
+3_1_Generator_Y2014.xlsx,Operable,Generator ID,gen_id
+3_1_Generator_Y2014.xlsx,Operable,Technology,technology
+3_1_Generator_Y2014.xlsx,Operable,Prime Mover,prime_mover
+3_1_Generator_Y2014.xlsx,Operable,Ownership,ownership
+3_1_Generator_Y2014.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2014.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2014.xlsx,Operable,Status,status
+3_1_Generator_Y2014.xlsx,Operable,Operating Month,operating_month
+3_1_Generator_Y2014.xlsx,Operable,Operating Year,operating_year
+3_1_Generator_Y2014.xlsx,Operable,Sector Name,sector_name
+3_1_Generator_Y2014.xlsx,Operable,Energy Source 1,energy_source_1
+3_1_Generator_Y2014.xlsx,Proposed,Utility ID,utility_id
+3_1_Generator_Y2014.xlsx,Proposed,Utility Name,utility_name
+3_1_Generator_Y2014.xlsx,Proposed,Plant Code,plant_id
+3_1_Generator_Y2014.xlsx,Proposed,Plant Name,plant_name
+3_1_Generator_Y2014.xlsx,Proposed,State,state
+3_1_Generator_Y2014.xlsx,Proposed,County,county
+3_1_Generator_Y2014.xlsx,Proposed,Generator ID,gen_id
+3_1_Generator_Y2014.xlsx,Proposed,Technology,technology
+3_1_Generator_Y2014.xlsx,Proposed,Prime Mover,prime_mover
+3_1_Generator_Y2014.xlsx,Proposed,Ownership,ownership
+3_1_Generator_Y2014.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2014.xlsx,Proposed,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2014.xlsx,Proposed,Status,status
+3_1_Generator_Y2014.xlsx,Proposed,Current Month,planned_month
+3_1_Generator_Y2014.xlsx,Proposed,Current Year,planned_year
+3_1_Generator_Y2014.xlsx,Proposed,Sector Name,sector_name
+3_1_Generator_Y2014.xlsx,Proposed,Energy Source 1,energy_source_1
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Utility ID,utility_id
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Utility Name,utility_name
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Plant Code,plant_id
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Plant Name,plant_name
+3_1_Generator_Y2014.xlsx,Retired and Canceled,State,state
+3_1_Generator_Y2014.xlsx,Retired and Canceled,County,county
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Generator ID,gen_id
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Technology,technology
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Ownership,ownership
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Status,status
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Operating Month,operating_month
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Operating Year,operating_year
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Sector Name,sector_name
+3_1_Generator_Y2014.xlsx,Retired and Canceled,Energy Source 1,energy_source_1
+3_1_Generator_Y2015.xlsx,Operable,Utility ID,utility_id
+3_1_Generator_Y2015.xlsx,Operable,Utility Name,utility_name
+3_1_Generator_Y2015.xlsx,Operable,Plant Code,plant_id
+3_1_Generator_Y2015.xlsx,Operable,Plant Name,plant_name
+3_1_Generator_Y2015.xlsx,Operable,State,state
+3_1_Generator_Y2015.xlsx,Operable,County,county
+3_1_Generator_Y2015.xlsx,Operable,Generator ID,gen_id
+3_1_Generator_Y2015.xlsx,Operable,Technology,technology
+3_1_Generator_Y2015.xlsx,Operable,Prime Mover,prime_mover
+3_1_Generator_Y2015.xlsx,Operable,Ownership,ownership
+3_1_Generator_Y2015.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2015.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2015.xlsx,Operable,Status,status
+3_1_Generator_Y2015.xlsx,Operable,Operating Month,operating_month
+3_1_Generator_Y2015.xlsx,Operable,Operating Year,operating_year
+3_1_Generator_Y2015.xlsx,Operable,Sector Name,sector_name
+3_1_Generator_Y2015.xlsx,Operable,Energy Source 1,energy_source_1
+3_1_Generator_Y2015.xlsx,Proposed,Utility ID,utility_id
+3_1_Generator_Y2015.xlsx,Proposed,Utility Name,utility_name
+3_1_Generator_Y2015.xlsx,Proposed,Plant Code,plant_id
+3_1_Generator_Y2015.xlsx,Proposed,Plant Name,plant_name
+3_1_Generator_Y2015.xlsx,Proposed,State,state
+3_1_Generator_Y2015.xlsx,Proposed,County,county
+3_1_Generator_Y2015.xlsx,Proposed,Generator ID,gen_id
+3_1_Generator_Y2015.xlsx,Proposed,Technology,technology
+3_1_Generator_Y2015.xlsx,Proposed,Prime Mover,prime_mover
+3_1_Generator_Y2015.xlsx,Proposed,Ownership,ownership
+3_1_Generator_Y2015.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2015.xlsx,Proposed,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2015.xlsx,Proposed,Status,status
+3_1_Generator_Y2015.xlsx,Proposed,Current Month,planned_month
+3_1_Generator_Y2015.xlsx,Proposed,Current Year,planned_year
+3_1_Generator_Y2015.xlsx,Proposed,Sector Name,sector_name
+3_1_Generator_Y2015.xlsx,Proposed,Energy Source 1,energy_source_1
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Utility ID,utility_id
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Utility Name,utility_name
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Plant Code,plant_id
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Plant Name,plant_name
+3_1_Generator_Y2015.xlsx,Retired and Canceled,State,state
+3_1_Generator_Y2015.xlsx,Retired and Canceled,County,county
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Generator ID,gen_id
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Technology,technology
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Ownership,ownership
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Status,status
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Operating Month,operating_month
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Operating Year,operating_year
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Sector Name,sector_name
+3_1_Generator_Y2015.xlsx,Retired and Canceled,Energy Source 1,energy_source_1
+3_1_Generator_Y2016.xlsx,Operable,Utility ID,utility_id
+3_1_Generator_Y2016.xlsx,Operable,Utility Name,utility_name
+3_1_Generator_Y2016.xlsx,Operable,Plant Code,plant_id
+3_1_Generator_Y2016.xlsx,Operable,Plant Name,plant_name
+3_1_Generator_Y2016.xlsx,Operable,State,state
+3_1_Generator_Y2016.xlsx,Operable,County,county
+3_1_Generator_Y2016.xlsx,Operable,Generator ID,gen_id
+3_1_Generator_Y2016.xlsx,Operable,Technology,technology
+3_1_Generator_Y2016.xlsx,Operable,Prime Mover,prime_mover
+3_1_Generator_Y2016.xlsx,Operable,Ownership,ownership
+3_1_Generator_Y2016.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2016.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2016.xlsx,Operable,Status,status
+3_1_Generator_Y2016.xlsx,Operable,Operating Month,operating_month
+3_1_Generator_Y2016.xlsx,Operable,Operating Year,operating_year
+3_1_Generator_Y2016.xlsx,Operable,Sector Name,sector_name
+3_1_Generator_Y2016.xlsx,Operable,Energy Source 1,energy_source_1
+3_1_Generator_Y2016.xlsx,Proposed,Utility ID,utility_id
+3_1_Generator_Y2016.xlsx,Proposed,Utility Name,utility_name
+3_1_Generator_Y2016.xlsx,Proposed,Plant Code,plant_id
+3_1_Generator_Y2016.xlsx,Proposed,Plant Name,plant_name
+3_1_Generator_Y2016.xlsx,Proposed,State,state
+3_1_Generator_Y2016.xlsx,Proposed,County,county
+3_1_Generator_Y2016.xlsx,Proposed,Generator ID,gen_id
+3_1_Generator_Y2016.xlsx,Proposed,Technology,technology
+3_1_Generator_Y2016.xlsx,Proposed,Prime Mover,prime_mover
+3_1_Generator_Y2016.xlsx,Proposed,Ownership,ownership
+3_1_Generator_Y2016.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2016.xlsx,Proposed,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2016.xlsx,Proposed,Status,status
+3_1_Generator_Y2016.xlsx,Proposed,Current Month,planned_month
+3_1_Generator_Y2016.xlsx,Proposed,Current Year,planned_year
+3_1_Generator_Y2016.xlsx,Proposed,Sector Name,sector_name
+3_1_Generator_Y2016.xlsx,Proposed,Energy Source 1,energy_source_1
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Utility ID,utility_id
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Utility Name,utility_name
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Plant Code,plant_id
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Plant Name,plant_name
+3_1_Generator_Y2016.xlsx,Retired and Canceled,State,state
+3_1_Generator_Y2016.xlsx,Retired and Canceled,County,county
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Generator ID,gen_id
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Technology,technology
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Ownership,ownership
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Status,status
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Operating Month,operating_month
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Operating Year,operating_year
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Sector Name,sector_name
+3_1_Generator_Y2016.xlsx,Retired and Canceled,Energy Source 1,energy_source_1
+3_1_Generator_Y2017.xlsx,Operable,Utility ID,utility_id
+3_1_Generator_Y2017.xlsx,Operable,Utility Name,utility_name
+3_1_Generator_Y2017.xlsx,Operable,Plant Code,plant_id
+3_1_Generator_Y2017.xlsx,Operable,Plant Name,plant_name
+3_1_Generator_Y2017.xlsx,Operable,State,state
+3_1_Generator_Y2017.xlsx,Operable,County,county
+3_1_Generator_Y2017.xlsx,Operable,Generator ID,gen_id
+3_1_Generator_Y2017.xlsx,Operable,Technology,technology
+3_1_Generator_Y2017.xlsx,Operable,Prime Mover,prime_mover
+3_1_Generator_Y2017.xlsx,Operable,Ownership,ownership
+3_1_Generator_Y2017.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2017.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2017.xlsx,Operable,Status,status
+3_1_Generator_Y2017.xlsx,Operable,Operating Month,operating_month
+3_1_Generator_Y2017.xlsx,Operable,Operating Year,operating_year
+3_1_Generator_Y2017.xlsx,Operable,Sector Name,sector_name
+3_1_Generator_Y2017.xlsx,Operable,Energy Source 1,energy_source_1
+3_1_Generator_Y2017.xlsx,Proposed,Utility ID,utility_id
+3_1_Generator_Y2017.xlsx,Proposed,Utility Name,utility_name
+3_1_Generator_Y2017.xlsx,Proposed,Plant Code,plant_id
+3_1_Generator_Y2017.xlsx,Proposed,Plant Name,plant_name
+3_1_Generator_Y2017.xlsx,Proposed,State,state
+3_1_Generator_Y2017.xlsx,Proposed,County,county
+3_1_Generator_Y2017.xlsx,Proposed,Generator ID,gen_id
+3_1_Generator_Y2017.xlsx,Proposed,Technology,technology
+3_1_Generator_Y2017.xlsx,Proposed,Prime Mover,prime_mover
+3_1_Generator_Y2017.xlsx,Proposed,Ownership,ownership
+3_1_Generator_Y2017.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2017.xlsx,Proposed,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2017.xlsx,Proposed,Status,status
+3_1_Generator_Y2017.xlsx,Proposed,Current Month,planned_month
+3_1_Generator_Y2017.xlsx,Proposed,Current Year,planned_year
+3_1_Generator_Y2017.xlsx,Proposed,Sector Name,sector_name
+3_1_Generator_Y2017.xlsx,Proposed,Energy Source 1,energy_source_1
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Utility ID,utility_id
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Utility Name,utility_name
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Plant Code,plant_id
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Plant Name,plant_name
+3_1_Generator_Y2017.xlsx,Retired and Canceled,State,state
+3_1_Generator_Y2017.xlsx,Retired and Canceled,County,county
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Generator ID,gen_id
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Technology,technology
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Ownership,ownership
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Status,status
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Operating Month,operating_month
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Operating Year,operating_year
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Sector Name,sector_name
+3_1_Generator_Y2017.xlsx,Retired and Canceled,Energy Source 1,energy_source_1
+3_1_Generator_Y2018.xlsx,Operable,Utility ID,utility_id
+3_1_Generator_Y2018.xlsx,Operable,Utility Name,utility_name
+3_1_Generator_Y2018.xlsx,Operable,Plant Code,plant_id
+3_1_Generator_Y2018.xlsx,Operable,Plant Name,plant_name
+3_1_Generator_Y2018.xlsx,Operable,State,state
+3_1_Generator_Y2018.xlsx,Operable,County,county
+3_1_Generator_Y2018.xlsx,Operable,Generator ID,gen_id
+3_1_Generator_Y2018.xlsx,Operable,Technology,technology
+3_1_Generator_Y2018.xlsx,Operable,Prime Mover,prime_mover
+3_1_Generator_Y2018.xlsx,Operable,Ownership,ownership
+3_1_Generator_Y2018.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2018.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2018.xlsx,Operable,Status,status
+3_1_Generator_Y2018.xlsx,Operable,Operating Month,operating_month
+3_1_Generator_Y2018.xlsx,Operable,Operating Year,operating_year
+3_1_Generator_Y2018.xlsx,Operable,Sector Name,sector_name
+3_1_Generator_Y2018.xlsx,Operable,Energy Source 1,energy_source_1
+3_1_Generator_Y2018.xlsx,Proposed,Utility ID,utility_id
+3_1_Generator_Y2018.xlsx,Proposed,Utility Name,utility_name
+3_1_Generator_Y2018.xlsx,Proposed,Plant Code,plant_id
+3_1_Generator_Y2018.xlsx,Proposed,Plant Name,plant_name
+3_1_Generator_Y2018.xlsx,Proposed,State,state
+3_1_Generator_Y2018.xlsx,Proposed,County,county
+3_1_Generator_Y2018.xlsx,Proposed,Generator ID,gen_id
+3_1_Generator_Y2018.xlsx,Proposed,Technology,technology
+3_1_Generator_Y2018.xlsx,Proposed,Prime Mover,prime_mover
+3_1_Generator_Y2018.xlsx,Proposed,Ownership,ownership
+3_1_Generator_Y2018.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2018.xlsx,Proposed,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2018.xlsx,Proposed,Status,status
+3_1_Generator_Y2018.xlsx,Proposed,Current Month,planned_month
+3_1_Generator_Y2018.xlsx,Proposed,Current Year,planned_year
+3_1_Generator_Y2018.xlsx,Proposed,Sector Name,sector_name
+3_1_Generator_Y2018.xlsx,Proposed,Energy Source 1,energy_source_1
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Utility ID,utility_id
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Utility Name,utility_name
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Plant Code,plant_id
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Plant Name,plant_name
+3_1_Generator_Y2018.xlsx,Retired and Canceled,State,state
+3_1_Generator_Y2018.xlsx,Retired and Canceled,County,county
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Generator ID,gen_id
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Technology,technology
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Ownership,ownership
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Status,status
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Operating Month,operating_month
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Operating Year,operating_year
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Sector Name,sector_name
+3_1_Generator_Y2018.xlsx,Retired and Canceled,Energy Source 1,energy_source_1
+3_1_Generator_Y2019.xlsx,Operable,Utility ID,utility_id
+3_1_Generator_Y2019.xlsx,Operable,Utility Name,utility_name
+3_1_Generator_Y2019.xlsx,Operable,Plant Code,plant_id
+3_1_Generator_Y2019.xlsx,Operable,Plant Name,plant_name
+3_1_Generator_Y2019.xlsx,Operable,State,state
+3_1_Generator_Y2019.xlsx,Operable,County,county
+3_1_Generator_Y2019.xlsx,Operable,Generator ID,gen_id
+3_1_Generator_Y2019.xlsx,Operable,Technology,technology
+3_1_Generator_Y2019.xlsx,Operable,Prime Mover,prime_mover
+3_1_Generator_Y2019.xlsx,Operable,Ownership,ownership
+3_1_Generator_Y2019.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2019.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2019.xlsx,Operable,Status,status
+3_1_Generator_Y2019.xlsx,Operable,Operating Month,operating_month
+3_1_Generator_Y2019.xlsx,Operable,Operating Year,operating_year
+3_1_Generator_Y2019.xlsx,Operable,Sector Name,sector_name
+3_1_Generator_Y2019.xlsx,Operable,Energy Source 1,energy_source_1
+3_1_Generator_Y2019.xlsx,Proposed,Utility ID,utility_id
+3_1_Generator_Y2019.xlsx,Proposed,Utility Name,utility_name
+3_1_Generator_Y2019.xlsx,Proposed,Plant Code,plant_id
+3_1_Generator_Y2019.xlsx,Proposed,Plant Name,plant_name
+3_1_Generator_Y2019.xlsx,Proposed,State,state
+3_1_Generator_Y2019.xlsx,Proposed,County,county
+3_1_Generator_Y2019.xlsx,Proposed,Generator ID,gen_id
+3_1_Generator_Y2019.xlsx,Proposed,Technology,technology
+3_1_Generator_Y2019.xlsx,Proposed,Prime Mover,prime_mover
+3_1_Generator_Y2019.xlsx,Proposed,Ownership,ownership
+3_1_Generator_Y2019.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2019.xlsx,Proposed,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2019.xlsx,Proposed,Status,status
+3_1_Generator_Y2019.xlsx,Proposed,Current Month,planned_month
+3_1_Generator_Y2019.xlsx,Proposed,Current Year,planned_year
+3_1_Generator_Y2019.xlsx,Proposed,Sector Name,sector_name
+3_1_Generator_Y2019.xlsx,Proposed,Energy Source 1,energy_source_1
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Utility ID,utility_id
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Utility Name,utility_name
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Plant Code,plant_id
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Plant Name,plant_name
+3_1_Generator_Y2019.xlsx,Retired and Canceled,State,state
+3_1_Generator_Y2019.xlsx,Retired and Canceled,County,county
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Generator ID,gen_id
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Technology,technology
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Ownership,ownership
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Status,status
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Operating Month,operating_month
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Operating Year,operating_year
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Sector Name,sector_name
+3_1_Generator_Y2019.xlsx,Retired and Canceled,Energy Source 1,energy_source_1
+3_1_Generator_Y2020.xlsx,Operable,Utility ID,utility_id
+3_1_Generator_Y2020.xlsx,Operable,Utility Name,utility_name
+3_1_Generator_Y2020.xlsx,Operable,Plant Code,plant_id
+3_1_Generator_Y2020.xlsx,Operable,Plant Name,plant_name
+3_1_Generator_Y2020.xlsx,Operable,State,state
+3_1_Generator_Y2020.xlsx,Operable,County,county
+3_1_Generator_Y2020.xlsx,Operable,Generator ID,gen_id
+3_1_Generator_Y2020.xlsx,Operable,Technology,technology
+3_1_Generator_Y2020.xlsx,Operable,Prime Mover,prime_mover
+3_1_Generator_Y2020.xlsx,Operable,Ownership,ownership
+3_1_Generator_Y2020.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2020.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2020.xlsx,Operable,Status,status
+3_1_Generator_Y2020.xlsx,Operable,Operating Month,operating_month
+3_1_Generator_Y2020.xlsx,Operable,Operating Year,operating_year
+3_1_Generator_Y2020.xlsx,Operable,Sector Name,sector_name
+3_1_Generator_Y2020.xlsx,Operable,Energy Source 1,energy_source_1
+3_1_Generator_Y2020.xlsx,Proposed,Utility ID,utility_id
+3_1_Generator_Y2020.xlsx,Proposed,Utility Name,utility_name
+3_1_Generator_Y2020.xlsx,Proposed,Plant Code,plant_id
+3_1_Generator_Y2020.xlsx,Proposed,Plant Name,plant_name
+3_1_Generator_Y2020.xlsx,Proposed,State,state
+3_1_Generator_Y2020.xlsx,Proposed,County,county
+3_1_Generator_Y2020.xlsx,Proposed,Generator ID,gen_id
+3_1_Generator_Y2020.xlsx,Proposed,Technology,technology
+3_1_Generator_Y2020.xlsx,Proposed,Prime Mover,prime_mover
+3_1_Generator_Y2020.xlsx,Proposed,Ownership,ownership
+3_1_Generator_Y2020.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2020.xlsx,Proposed,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2020.xlsx,Proposed,Status,status
+3_1_Generator_Y2020.xlsx,Proposed,Current Month,planned_month
+3_1_Generator_Y2020.xlsx,Proposed,Current Year,planned_year
+3_1_Generator_Y2020.xlsx,Proposed,Sector Name,sector_name
+3_1_Generator_Y2020.xlsx,Proposed,Energy Source 1,energy_source_1
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Utility ID,utility_id
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Utility Name,utility_name
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Plant Code,plant_id
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Plant Name,plant_name
+3_1_Generator_Y2020.xlsx,Retired and Canceled,State,state
+3_1_Generator_Y2020.xlsx,Retired and Canceled,County,county
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Generator ID,gen_id
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Technology,technology
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Ownership,ownership
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Status,status
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Operating Month,operating_month
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Operating Year,operating_year
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Sector Name,sector_name
+3_1_Generator_Y2020.xlsx,Retired and Canceled,Energy Source 1,energy_source_1
+3_1_Generator_Y2021.xlsx,Operable,Utility ID,utility_id
+3_1_Generator_Y2021.xlsx,Operable,Utility Name,utility_name
+3_1_Generator_Y2021.xlsx,Operable,Plant Code,plant_id
+3_1_Generator_Y2021.xlsx,Operable,Plant Name,plant_name
+3_1_Generator_Y2021.xlsx,Operable,State,state
+3_1_Generator_Y2021.xlsx,Operable,County,county
+3_1_Generator_Y2021.xlsx,Operable,Generator ID,gen_id
+3_1_Generator_Y2021.xlsx,Operable,Technology,technology
+3_1_Generator_Y2021.xlsx,Operable,Prime Mover,prime_mover
+3_1_Generator_Y2021.xlsx,Operable,Ownership,ownership
+3_1_Generator_Y2021.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2021.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2021.xlsx,Operable,Status,status
+3_1_Generator_Y2021.xlsx,Operable,Operating Month,operating_month
+3_1_Generator_Y2021.xlsx,Operable,Operating Year,operating_year
+3_1_Generator_Y2021.xlsx,Operable,Sector Name,sector_name
+3_1_Generator_Y2021.xlsx,Operable,Energy Source 1,energy_source_1
+3_1_Generator_Y2021.xlsx,Proposed,Utility ID,utility_id
+3_1_Generator_Y2021.xlsx,Proposed,Utility Name,utility_name
+3_1_Generator_Y2021.xlsx,Proposed,Plant Code,plant_id
+3_1_Generator_Y2021.xlsx,Proposed,Plant Name,plant_name
+3_1_Generator_Y2021.xlsx,Proposed,State,state
+3_1_Generator_Y2021.xlsx,Proposed,County,county
+3_1_Generator_Y2021.xlsx,Proposed,Generator ID,gen_id
+3_1_Generator_Y2021.xlsx,Proposed,Technology,technology
+3_1_Generator_Y2021.xlsx,Proposed,Prime Mover,prime_mover
+3_1_Generator_Y2021.xlsx,Proposed,Ownership,ownership
+3_1_Generator_Y2021.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2021.xlsx,Proposed,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2021.xlsx,Proposed,Status,status
+3_1_Generator_Y2021.xlsx,Proposed,Current Month,planned_month
+3_1_Generator_Y2021.xlsx,Proposed,Current Year,planned_year
+3_1_Generator_Y2021.xlsx,Proposed,Sector Name,sector_name
+3_1_Generator_Y2021.xlsx,Proposed,Energy Source 1,energy_source_1
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Utility ID,utility_id
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Utility Name,utility_name
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Plant Code,plant_id
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Plant Name,plant_name
+3_1_Generator_Y2021.xlsx,Retired and Canceled,State,state
+3_1_Generator_Y2021.xlsx,Retired and Canceled,County,county
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Generator ID,gen_id
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Technology,technology
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Ownership,ownership
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Status,status
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Operating Month,operating_month
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Operating Year,operating_year
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Sector Name,sector_name
+3_1_Generator_Y2021.xlsx,Retired and Canceled,Energy Source 1,energy_source_1
+3_1_Generator_Y2022.xlsx,Operable,Utility ID,utility_id
+3_1_Generator_Y2022.xlsx,Operable,Utility Name,utility_name
+3_1_Generator_Y2022.xlsx,Operable,Plant Code,plant_id
+3_1_Generator_Y2022.xlsx,Operable,Plant Name,plant_name
+3_1_Generator_Y2022.xlsx,Operable,State,state
+3_1_Generator_Y2022.xlsx,Operable,County,county
+3_1_Generator_Y2022.xlsx,Operable,Generator ID,gen_id
+3_1_Generator_Y2022.xlsx,Operable,Technology,technology
+3_1_Generator_Y2022.xlsx,Operable,Prime Mover,prime_mover
+3_1_Generator_Y2022.xlsx,Operable,Ownership,ownership
+3_1_Generator_Y2022.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2022.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2022.xlsx,Operable,Status,status
+3_1_Generator_Y2022.xlsx,Operable,Operating Month,operating_month
+3_1_Generator_Y2022.xlsx,Operable,Operating Year,operating_year
+3_1_Generator_Y2022.xlsx,Operable,Sector Name,sector_name
+3_1_Generator_Y2022.xlsx,Operable,Energy Source 1,energy_source_1
+3_1_Generator_Y2022.xlsx,Proposed,Utility ID,utility_id
+3_1_Generator_Y2022.xlsx,Proposed,Utility Name,utility_name
+3_1_Generator_Y2022.xlsx,Proposed,Plant Code,plant_id
+3_1_Generator_Y2022.xlsx,Proposed,Plant Name,plant_name
+3_1_Generator_Y2022.xlsx,Proposed,State,state
+3_1_Generator_Y2022.xlsx,Proposed,County,county
+3_1_Generator_Y2022.xlsx,Proposed,Generator ID,gen_id
+3_1_Generator_Y2022.xlsx,Proposed,Technology,technology
+3_1_Generator_Y2022.xlsx,Proposed,Prime Mover,prime_mover
+3_1_Generator_Y2022.xlsx,Proposed,Ownership,ownership
+3_1_Generator_Y2022.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2022.xlsx,Proposed,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2022.xlsx,Proposed,Status,status
+3_1_Generator_Y2022.xlsx,Proposed,Current Month,planned_month
+3_1_Generator_Y2022.xlsx,Proposed,Current Year,planned_year
+3_1_Generator_Y2022.xlsx,Proposed,Sector Name,sector_name
+3_1_Generator_Y2022.xlsx,Proposed,Energy Source 1,energy_source_1
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Utility ID,utility_id
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Utility Name,utility_name
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Plant Code,plant_id
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Plant Name,plant_name
+3_1_Generator_Y2022.xlsx,Retired and Canceled,State,state
+3_1_Generator_Y2022.xlsx,Retired and Canceled,County,county
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Generator ID,gen_id
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Technology,technology
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Ownership,ownership
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Status,status
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Operating Month,operating_month
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Operating Year,operating_year
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Sector Name,sector_name
+3_1_Generator_Y2022.xlsx,Retired and Canceled,Energy Source 1,energy_source_1
+3_1_Generator_Y2023.xlsx,Operable,Utility ID,utility_id
+3_1_Generator_Y2023.xlsx,Operable,Utility Name,utility_name
+3_1_Generator_Y2023.xlsx,Operable,Plant Code,plant_id
+3_1_Generator_Y2023.xlsx,Operable,Plant Name,plant_name
+3_1_Generator_Y2023.xlsx,Operable,State,state
+3_1_Generator_Y2023.xlsx,Operable,County,county
+3_1_Generator_Y2023.xlsx,Operable,Generator ID,gen_id
+3_1_Generator_Y2023.xlsx,Operable,Technology,technology
+3_1_Generator_Y2023.xlsx,Operable,Prime Mover,prime_mover
+3_1_Generator_Y2023.xlsx,Operable,Ownership,ownership
+3_1_Generator_Y2023.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2023.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2023.xlsx,Operable,Status,status
+3_1_Generator_Y2023.xlsx,Operable,Operating Month,operating_month
+3_1_Generator_Y2023.xlsx,Operable,Operating Year,operating_year
+3_1_Generator_Y2023.xlsx,Operable,Sector Name,sector_name
+3_1_Generator_Y2023.xlsx,Operable,Energy Source 1,energy_source_1
+3_1_Generator_Y2023.xlsx,Proposed,Utility ID,utility_id
+3_1_Generator_Y2023.xlsx,Proposed,Utility Name,utility_name
+3_1_Generator_Y2023.xlsx,Proposed,Plant Code,plant_id
+3_1_Generator_Y2023.xlsx,Proposed,Plant Name,plant_name
+3_1_Generator_Y2023.xlsx,Proposed,State,state
+3_1_Generator_Y2023.xlsx,Proposed,County,county
+3_1_Generator_Y2023.xlsx,Proposed,Generator ID,gen_id
+3_1_Generator_Y2023.xlsx,Proposed,Technology,technology
+3_1_Generator_Y2023.xlsx,Proposed,Prime Mover,prime_mover
+3_1_Generator_Y2023.xlsx,Proposed,Ownership,ownership
+3_1_Generator_Y2023.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2023.xlsx,Proposed,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2023.xlsx,Proposed,Status,status
+3_1_Generator_Y2023.xlsx,Proposed,Current Month,planned_month
+3_1_Generator_Y2023.xlsx,Proposed,Current Year,planned_year
+3_1_Generator_Y2023.xlsx,Proposed,Sector Name,sector_name
+3_1_Generator_Y2023.xlsx,Proposed,Energy Source 1,energy_source_1
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Utility ID,utility_id
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Utility Name,utility_name
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Plant Code,plant_id
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Plant Name,plant_name
+3_1_Generator_Y2023.xlsx,Retired and Canceled,State,state
+3_1_Generator_Y2023.xlsx,Retired and Canceled,County,county
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Generator ID,gen_id
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Technology,technology
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Ownership,ownership
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Status,status
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Operating Month,operating_month
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Operating Year,operating_year
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Sector Name,sector_name
+3_1_Generator_Y2023.xlsx,Retired and Canceled,Energy Source 1,energy_source_1
+3_1_Generator_Y2024.xlsx,Operable,Utility ID,utility_id
+3_1_Generator_Y2024.xlsx,Operable,Utility Name,utility_name
+3_1_Generator_Y2024.xlsx,Operable,Plant Code,plant_id
+3_1_Generator_Y2024.xlsx,Operable,Plant Name,plant_name
+3_1_Generator_Y2024.xlsx,Operable,State,state
+3_1_Generator_Y2024.xlsx,Operable,County,county
+3_1_Generator_Y2024.xlsx,Operable,Generator ID,gen_id
+3_1_Generator_Y2024.xlsx,Operable,Technology,technology
+3_1_Generator_Y2024.xlsx,Operable,Prime Mover,prime_mover
+3_1_Generator_Y2024.xlsx,Operable,Ownership,ownership
+3_1_Generator_Y2024.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2024.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2024.xlsx,Operable,Status,status
+3_1_Generator_Y2024.xlsx,Operable,Operating Month,operating_month
+3_1_Generator_Y2024.xlsx,Operable,Operating Year,operating_year
+3_1_Generator_Y2024.xlsx,Operable,Sector Name,sector_name
+3_1_Generator_Y2024.xlsx,Operable,Energy Source 1,energy_source_1
+3_1_Generator_Y2024.xlsx,Proposed,Utility ID,utility_id
+3_1_Generator_Y2024.xlsx,Proposed,Utility Name,utility_name
+3_1_Generator_Y2024.xlsx,Proposed,Plant Code,plant_id
+3_1_Generator_Y2024.xlsx,Proposed,Plant Name,plant_name
+3_1_Generator_Y2024.xlsx,Proposed,State,state
+3_1_Generator_Y2024.xlsx,Proposed,County,county
+3_1_Generator_Y2024.xlsx,Proposed,Generator ID,gen_id
+3_1_Generator_Y2024.xlsx,Proposed,Technology,technology
+3_1_Generator_Y2024.xlsx,Proposed,Prime Mover,prime_mover
+3_1_Generator_Y2024.xlsx,Proposed,Ownership,ownership
+3_1_Generator_Y2024.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2024.xlsx,Proposed,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2024.xlsx,Proposed,Status,status
+3_1_Generator_Y2024.xlsx,Proposed,Current Month,planned_month
+3_1_Generator_Y2024.xlsx,Proposed,Current Year,planned_year
+3_1_Generator_Y2024.xlsx,Proposed,Sector Name,sector_name
+3_1_Generator_Y2024.xlsx,Proposed,Energy Source 1,energy_source_1
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Utility ID,utility_id
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Utility Name,utility_name
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Plant Code,plant_id
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Plant Name,plant_name
+3_1_Generator_Y2024.xlsx,Retired and Canceled,State,state
+3_1_Generator_Y2024.xlsx,Retired and Canceled,County,county
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Generator ID,gen_id
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Technology,technology
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Ownership,ownership
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Status,status
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Operating Month,operating_month
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Operating Year,operating_year
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Sector Name,sector_name
+3_1_Generator_Y2024.xlsx,Retired and Canceled,Energy Source 1,energy_source_1
+3_1_Generator_Y2025.xlsx,Operable,Utility ID,utility_id
+3_1_Generator_Y2025.xlsx,Operable,Utility Name,utility_name
+3_1_Generator_Y2025.xlsx,Operable,Plant Code,plant_id
+3_1_Generator_Y2025.xlsx,Operable,Plant Name,plant_name
+3_1_Generator_Y2025.xlsx,Operable,State,state
+3_1_Generator_Y2025.xlsx,Operable,County,county
+3_1_Generator_Y2025.xlsx,Operable,Generator ID,gen_id
+3_1_Generator_Y2025.xlsx,Operable,Technology,technology
+3_1_Generator_Y2025.xlsx,Operable,Prime Mover,prime_mover
+3_1_Generator_Y2025.xlsx,Operable,Ownership,ownership
+3_1_Generator_Y2025.xlsx,Operable,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2025.xlsx,Operable,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2025.xlsx,Operable,Status,status
+3_1_Generator_Y2025.xlsx,Operable,Operating Month,operating_month
+3_1_Generator_Y2025.xlsx,Operable,Operating Year,operating_year
+3_1_Generator_Y2025.xlsx,Operable,Sector Name,sector_name
+3_1_Generator_Y2025.xlsx,Operable,Energy Source 1,energy_source_1
+3_1_Generator_Y2025.xlsx,Proposed,Utility ID,utility_id
+3_1_Generator_Y2025.xlsx,Proposed,Utility Name,utility_name
+3_1_Generator_Y2025.xlsx,Proposed,Plant Code,plant_id
+3_1_Generator_Y2025.xlsx,Proposed,Plant Name,plant_name
+3_1_Generator_Y2025.xlsx,Proposed,State,state
+3_1_Generator_Y2025.xlsx,Proposed,County,county
+3_1_Generator_Y2025.xlsx,Proposed,Generator ID,gen_id
+3_1_Generator_Y2025.xlsx,Proposed,Technology,technology
+3_1_Generator_Y2025.xlsx,Proposed,Prime Mover,prime_mover
+3_1_Generator_Y2025.xlsx,Proposed,Ownership,ownership
+3_1_Generator_Y2025.xlsx,Proposed,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2025.xlsx,Proposed,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2025.xlsx,Proposed,Status,status
+3_1_Generator_Y2025.xlsx,Proposed,Current Month,planned_month
+3_1_Generator_Y2025.xlsx,Proposed,Current Year,planned_year
+3_1_Generator_Y2025.xlsx,Proposed,Sector Name,sector_name
+3_1_Generator_Y2025.xlsx,Proposed,Energy Source 1,energy_source_1
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Utility ID,utility_id
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Utility Name,utility_name
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Plant Code,plant_id
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Plant Name,plant_name
+3_1_Generator_Y2025.xlsx,Retired and Canceled,State,state
+3_1_Generator_Y2025.xlsx,Retired and Canceled,County,county
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Generator ID,gen_id
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Technology,technology
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Prime Mover,prime_mover
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Ownership,ownership
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Nameplate Capacity (MW),nameplate_mw
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Summer Capacity (MW),summer_mw
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Status,status
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Operating Month,operating_month
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Operating Year,operating_year
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Retirement Month,retirement_month
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Retirement Year,retirement_year
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Sector Name,sector_name
+3_1_Generator_Y2025.xlsx,Retired and Canceled,Energy Source 1,energy_source_1

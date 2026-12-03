@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "US utility-scale battery storage deployment, 2010–2026: unit-level panel, code and analysis"
+authors:
+  - family-names: "Kumar"
+    given-names: "Nikhil"
+    affiliation: "Independent Researcher, Sunnyvale, California, USA"
+version: "1.0.0"
+date-released: "2026-12-02"
+license: "MIT"
+repository-code: "https://github.com/NikhilNitrkl89/us-bess-deployment-2010-2026"
+keywords:
+  - battery energy storage
+  - EIA-860
+  - grid-scale storage
+  - storage duration
+  - interconnection queues

@@ -1,0 +1,17 @@
+year,plant_id,plant_name,state,mw,mwh
+2010,57583,Battery Energy Storage System,AK,40.0,11.0
+2011,57447,Laurel Mountain Hybrid,WV,16.0,16.0
+2012,57082,Kaheawa Wind Power II LLC,HI,10.0,20.0
+2013,59257,Yerba Buena,CA,4.0,28.0
+2014,59257,Yerba Buena,CA,4.0,28.0
+2015,59257,Yerba Buena,CA,4.0,28.0
+2016,60661,Mira Loma Energy Storage Facility,CA,20.0,80.0
+2017,60570,Escondido Energy Storage,CA,30.0,120.0
+2018,60570,Escondido Energy Storage,CA,30.0,120.0
+2019,60570,Escondido Energy Storage,CA,30.0,120.0
+2020,63834,Gateway Energy Storage System,CA,250.0,1000.0
+2021,260,Dynegy Moss Landing Power Plant Hybrid,CA,400.0,1600.0
+2022,260,Dynegy Moss Landing Power Plant Hybrid,CA,400.0,1600.0
+2023,260,Dynegy Moss Landing Power Plant Hybrid,CA,750.0,3000.0
+2024,260,Dynegy Moss Landing Power Plant Hybrid,CA,750.0,3000.0
+2025,66494,Menifee Power Bank,CA,680.0,2720.0

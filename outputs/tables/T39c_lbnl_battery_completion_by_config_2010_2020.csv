@@ -1,0 +1,3 @@
+config,n,gw,operational_pct_mw,operational_pct_n,withdrawn_pct_mw,withdrawn_pct_n,active_pct_mw,active_pct_n,suspended_pct_mw,suspended_pct_n
+Hybrid,411.0,79.7,5.9,9.7,51.9,56.0,42.1,34.1,0.1,0.2
+Standalone,1419.0,135.6,7.2,9.2,63.9,71.3,26.8,17.1,2.2,2.5

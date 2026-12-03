@@ -1,0 +1,6 @@
+hybrid,plants,mwh_cap,median_cycles,cap_wtd_cycles,median_rte,energy_wtd_rte
+Co-located other generation,12.0,463.7,277.031,159.92,0.766,0.677
+Co-located solar,279.0,29362.7,165.36,294.807,0.864,0.874
+Co-located solar+wind,2.0,121.0,114.104,187.967,0.709,0.621
+Co-located wind,4.0,235.5,297.58,303.261,0.762,0.768
+Standalone,305.0,37065.6,231.278,300.564,0.844,0.856

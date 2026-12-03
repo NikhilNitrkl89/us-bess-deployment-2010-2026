@@ -1,0 +1,46 @@
+{
+  "pre2010_units_mw": [
+    7,
+    49.0
+  ],
+  "states_with_bess_2025": 42,
+  "first_year_4h_sustained_majority_mw_by_iso": {
+    "CAISO": 2020,
+    "ERCOT": null,
+    "ISO-NE": null,
+    "MISO": 2024,
+    "NYISO": 2024,
+    "Non-ISO AK/HI": 2024,
+    "Non-ISO Southeast": null,
+    "Non-ISO West": 2021,
+    "PJM": 2025,
+    "SPP": 2025,
+    "US": null
+  },
+  "gt4h_units_total": 73,
+  "gt4h_mw_total": 1129.3,
+  "primary_flag_coverage_by_report_year": {
+    "2016": 0.0,
+    "2017": 0.0,
+    "2018": 0.0,
+    "2019": 0.0,
+    "2020": 0.0,
+    "2021": 0.0,
+    "2022": 0.0,
+    "2023": 0.993,
+    "2024": 0.999,
+    "2025": 0.999
+  },
+  "2026_ytd_860m": {
+    "units": 156,
+    "mw": 13099.0,
+    "mwh": 35520.7,
+    "latest_month": 10
+  },
+  "860_2025_proposed": {
+    "units": 607,
+    "mw": 74097.2,
+    "mwh": 235767.0,
+    "mw_wtd_duration_h": 3.18
+  }
+}

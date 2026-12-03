@@ -1,0 +1,171 @@
+{
+  "excluded_nonbattery_2025_schedule3_4": {
+    "CE": {
+      "units": 1,
+      "mw": 110.0
+    },
+    "CP": {
+      "units": 3,
+      "mw": 405.0
+    },
+    "FW": {
+      "units": 5,
+      "mw": 47.0
+    }
+  },
+  "excluded_pumped_storage_2025": {
+    "units": 150,
+    "mw": 22224.1
+  },
+  "universe_units_ever_operable_or_retired": 1064,
+  "canceled_or_postponed_never_operated": 152,
+  "status_2025": {
+    "operating": 1003,
+    "retired": 49,
+    "dropped_from_reporting": 12
+  },
+  "dropped_units_detail": [
+    {
+      "plant_id": "56052",
+      "gen_id": "BMY",
+      "plant_name": "Meyersdale Windpower",
+      "state": "PA",
+      "nameplate_mw": "18.0",
+      "operating_year": "2015.0",
+      "last_report_year": "2017.0"
+    },
+    {
+      "plant_id": "57693",
+      "gen_id": "AESBT",
+      "plant_name": "DOE Golden NWTC Research Side Hybrid",
+      "state": "CO",
+      "nameplate_mw": "0.3",
+      "operating_year": "2019.0",
+      "last_report_year": "2019.0"
+    },
+    {
+      "plant_id": "57693",
+      "gen_id": "NRELB",
+      "plant_name": "DOE Golden NWTC Research Side Hybrid",
+      "state": "CO",
+      "nameplate_mw": "1.0",
+      "operating_year": "2019.0",
+      "last_report_year": "2019.0"
+    },
+    {
+      "plant_id": "63412",
+      "gen_id": "SDZOO",
+      "plant_name": "San Diego Zoo",
+      "state": "CA",
+      "nameplate_mw": "1.0",
+      "operating_year": "2019.0",
+      "last_report_year": "2021.0"
+    },
+    {
+      "plant_id": "63435",
+      "gen_id": "BATT",
+      "plant_name": "Partridge Solar Project CSG Hybrid",
+      "state": "MA",
+      "nameplate_mw": "1.3",
+      "operating_year": "2020.0",
+      "last_report_year": "2020.0"
+    },
+    {
+      "plant_id": "64291",
+      "gen_id": "B1",
+      "plant_name": "Lincoln Medical and Mental Health Center",
+      "state": "NY",
+      "nameplate_mw": "1.0",
+      "operating_year": "1970.0",
+      "last_report_year": "2023.0"
+    },
+    {
+      "plant_id": "64291",
+      "gen_id": "B2",
+      "plant_name": "Lincoln Medical and Mental Health Center",
+      "state": "NY",
+      "nameplate_mw": "1.0",
+      "operating_year": "1970.0",
+      "last_report_year": "2023.0"
+    },
+    {
+      "plant_id": "64291",
+      "gen_id": "B3",
+      "plant_name": "Lincoln Medical and Mental Health Center",
+      "state": "NY",
+      "nameplate_mw": "1.0",
+      "operating_year": "1998.0",
+      "last_report_year": "2023.0"
+    },
+    {
+      "plant_id": "61737",
+      "gen_id": "GEN5",
+      "plant_name": "Navy Yard Peaker Station",
+      "state": "PA",
+      "nameplate_mw": "6.2",
+      "operating_year": "2021.0",
+      "last_report_year": "2022.0"
+    },
+    {
+      "plant_id": "645",
+      "gen_id": "BESS1",
+      "plant_name": "Big Bend",
+      "state": "FL",
+      "nameplate_mw": "12.6",
+      "operating_year": "2017.0",
+      "last_report_year": "2024.0"
+    },
+    {
+      "plant_id": "63091",
+      "gen_id": "18027",
+      "plant_name": "UC Santa Cruz Solar",
+      "state": "CA",
+      "nameplate_mw": "1.0",
+      "operating_year": "2022.0",
+      "last_report_year": "2022.0"
+    },
+    {
+      "plant_id": "64921",
+      "gen_id": "SAP2",
+      "plant_name": "Santa Ana Storage 2",
+      "state": "CA",
+      "nameplate_mw": "20.0",
+      "operating_year": "2022.0",
+      "last_report_year": "2023.0"
+    }
+  ],
+  "operating_units_retired_flag_conflict": 0,
+  "mwh_source": {
+    "latest_record": 1060,
+    "missing": 4
+  },
+  "units_mw_nonpositive": [],
+  "units_mwh_changed_gt5pct_across_vintages": 38,
+  "iso_nonISO_other_units": [],
+  "missing_latlon_units": 0,
+  "missing_ba_units": 12,
+  "hybrid_class_units": {
+    "Standalone": 542,
+    "Co-located solar": 459,
+    "Co-located other generation": 40,
+    "Co-located wind": 15,
+    "Co-located solar+wind": 8
+  },
+  "direct_support_to_other_plant_units": 17,
+  "coupling_units": {
+    "Blank (standalone)": 511,
+    "AC coupled": 264,
+    "DC coupled": 110,
+    "Blank (co-located)": 99,
+    "DC tightly coupled": 52,
+    "Independent": 15,
+    "Not reported (pre-2023 form)": 13
+  },
+  "owner_source": {
+    "Operator (Schedule 3)": 894,
+    "Schedule 4 (largest share)": 170
+  },
+  "units_written": 1064,
+  "operating_year_missing": 0,
+  "sites_written": 1005
+}

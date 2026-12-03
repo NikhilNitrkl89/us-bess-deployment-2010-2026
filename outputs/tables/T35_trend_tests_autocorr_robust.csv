@@ -1,0 +1,5 @@
+series,n,mk_p,hamed_rao_p,yue_wang_p,sen
+MW-weighted duration,14,0.0003,0.0003,0.0,0.15
+Median unit duration,14,0.00648,0.00648,0.0,0.07
+log10 median site MW,14,0.00499,0.00499,1e-05,0.0783
+Share of new sites >=100 MW,14,0.00015,0.01005,2e-05,2.04

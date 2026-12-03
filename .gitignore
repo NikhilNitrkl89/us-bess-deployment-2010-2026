@@ -1,0 +1,6 @@
+data/raw/
+data/interim/
+.env-bess/
+__pycache__/
+*.pyc
+.DS_Store

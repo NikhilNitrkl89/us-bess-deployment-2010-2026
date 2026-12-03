@@ -1,0 +1,11 @@
+iso,Co-located other generation,Co-located solar,Co-located solar+wind,Co-located wind,Standalone
+CAISO,3.65,38.52,0.0,0.0,57.83
+ERCOT,1.91,12.23,0.0,2.52,83.34
+ISO-NE,10.35,35.06,0.0,0.0,54.59
+MISO,2.74,52.17,0.04,0.0,45.06
+NYISO,0.0,39.89,0.0,0.0,60.11
+Non-ISO AK/HI,7.48,47.63,0.19,3.24,41.47
+Non-ISO Southeast,0.01,79.21,0.0,0.0,20.78
+Non-ISO West,0.35,52.53,0.36,0.01,46.75
+PJM,0.19,27.56,0.16,3.88,68.21
+SPP,0.0,2.97,55.81,0.18,41.04

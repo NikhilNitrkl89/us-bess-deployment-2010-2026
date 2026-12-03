@@ -1,0 +1,978 @@
+year,sheet,column
+2016,Operable,Utility ID
+2016,Operable,Utility Name
+2016,Operable,Plant Code
+2016,Operable,Plant Name
+2016,Operable,State
+2016,Operable,County
+2016,Operable,Generator ID
+2016,Operable,Status
+2016,Operable,Technology
+2016,Operable,Prime Mover
+2016,Operable,Sector Name
+2016,Operable,Sector
+2016,Operable,Nameplate Capacity (MW)
+2016,Operable,Summer Capacity (MW)
+2016,Operable,Winter Capacity (MW)
+2016,Operable,Operating Month
+2016,Operable,Operating Year
+2016,Operable,Nameplate Energy Capacity (MWh)
+2016,Operable,Maximum Charge Rate (MW)
+2016,Operable,Maximum Discharge Rate (MW)
+2016,Operable,Storage Technology 1
+2016,Operable,Storage Technology 2
+2016,Operable,Storage Technology 3
+2016,Operable,Storage Technology 4
+2016,Operable,Nameplate Reactive Power Rating
+2016,Operable,Storage Enclosure Type
+2016,Operable,Arbitrage
+2016,Operable,Frequency Regulation
+2016,Operable,Load Following
+2016,Operable,Ramping / Spinning Reserve
+2016,Operable,Co-Located Renewable Firming
+2016,Operable,Transmission and Distribution Deferral
+2016,Operable,System Peak Shaving
+2016,Operable,Load Management
+2016,Operable,Voltage or Reactive Power Support
+2016,Operable,Backup Power
+2016,Operable,Excess Wind and Solar Generation
+2016,Retired and Canceled,Utility ID
+2016,Retired and Canceled,Utility Name
+2016,Retired and Canceled,Plant Code
+2016,Retired and Canceled,Plant Name
+2016,Retired and Canceled,State
+2016,Retired and Canceled,County
+2016,Retired and Canceled,Generator ID
+2016,Retired and Canceled,Status
+2016,Retired and Canceled,Technology
+2016,Retired and Canceled,Prime Mover
+2016,Retired and Canceled,Sector Name
+2016,Retired and Canceled,Sector
+2016,Retired and Canceled,Nameplate Capacity (MW)
+2016,Retired and Canceled,Summer Capacity (MW)
+2016,Retired and Canceled,Winter Capacity (MW)
+2016,Retired and Canceled,Retirement Month
+2016,Retired and Canceled,Retirement Year
+2016,Retired and Canceled,Nameplate Energy Capacity (MWh)
+2016,Retired and Canceled,Maximum Charge Rate (MW)
+2016,Retired and Canceled,Maximum Discharge Rate (MW)
+2016,Retired and Canceled,Storage Technology 1
+2016,Retired and Canceled,Storage Technology 2
+2016,Retired and Canceled,Storage Technology 3
+2016,Retired and Canceled,Storage Technology 4
+2016,Retired and Canceled,Nameplate Reactive Power Rating
+2016,Retired and Canceled,Storage Enclosure Type
+2016,Retired and Canceled,Arbitrage
+2016,Retired and Canceled,Frequency Regulation
+2016,Retired and Canceled,Load Following
+2016,Retired and Canceled,Ramping / Spinning Reserve
+2016,Retired and Canceled,Co-Located Renewable Firming
+2016,Retired and Canceled,Transmission and Distribution Deferral
+2016,Retired and Canceled,System Peak Shaving
+2016,Retired and Canceled,Load Management
+2016,Retired and Canceled,Voltage or Reactive Power Support
+2016,Retired and Canceled,Backup Power
+2016,Retired and Canceled,Excess Wind and Solar Generation
+2017,Operable,Utility ID
+2017,Operable,Utility Name
+2017,Operable,Plant Code
+2017,Operable,Plant Name
+2017,Operable,State
+2017,Operable,County
+2017,Operable,Generator ID
+2017,Operable,Status
+2017,Operable,Technology
+2017,Operable,Prime Mover
+2017,Operable,Sector Name
+2017,Operable,Sector
+2017,Operable,Nameplate Capacity (MW)
+2017,Operable,Summer Capacity (MW)
+2017,Operable,Winter Capacity (MW)
+2017,Operable,Operating Month
+2017,Operable,Operating Year
+2017,Operable,Nameplate Energy Capacity (MWh)
+2017,Operable,Maximum Charge Rate (MW)
+2017,Operable,Maximum Discharge Rate (MW)
+2017,Operable,Storage Technology 1
+2017,Operable,Storage Technology 2
+2017,Operable,Storage Technology 3
+2017,Operable,Storage Technology 4
+2017,Operable,Nameplate Reactive Power Rating
+2017,Operable,Storage Enclosure Type
+2017,Operable,Arbitrage
+2017,Operable,Frequency Regulation
+2017,Operable,Load Following
+2017,Operable,Ramping / Spinning Reserve
+2017,Operable,Co-Located Renewable Firming
+2017,Operable,Transmission and Distribution Deferral
+2017,Operable,System Peak Shaving
+2017,Operable,Load Management
+2017,Operable,Voltage or Reactive Power Support
+2017,Operable,Backup Power
+2017,Operable,Excess Wind and Solar Generation
+2017,Retired and Canceled,Utility ID
+2017,Retired and Canceled,Utility Name
+2017,Retired and Canceled,Plant Code
+2017,Retired and Canceled,Plant Name
+2017,Retired and Canceled,State
+2017,Retired and Canceled,County
+2017,Retired and Canceled,Generator ID
+2017,Retired and Canceled,Status
+2017,Retired and Canceled,Technology
+2017,Retired and Canceled,Prime Mover
+2017,Retired and Canceled,Sector Name
+2017,Retired and Canceled,Sector
+2017,Retired and Canceled,Nameplate Capacity (MW)
+2017,Retired and Canceled,Summer Capacity (MW)
+2017,Retired and Canceled,Winter Capacity (MW)
+2017,Retired and Canceled,Operating Month
+2017,Retired and Canceled,Operating Year
+2017,Retired and Canceled,Retirement Month
+2017,Retired and Canceled,Retirement Year
+2017,Retired and Canceled,Nameplate Energy Capacity (MWh)
+2017,Retired and Canceled,Maximum Charge Rate (MW)
+2017,Retired and Canceled,Maximum Discharge Rate (MW)
+2017,Retired and Canceled,Storage Technology 1
+2017,Retired and Canceled,Storage Technology 2
+2017,Retired and Canceled,Storage Technology 3
+2017,Retired and Canceled,Storage Technology 4
+2017,Retired and Canceled,Nameplate Reactive Power Rating
+2017,Retired and Canceled,Storage Enclosure Type
+2017,Retired and Canceled,Arbitrage
+2017,Retired and Canceled,Frequency Regulation
+2017,Retired and Canceled,Load Following
+2017,Retired and Canceled,Ramping / Spinning Reserve
+2017,Retired and Canceled,Co-Located Renewable Firming
+2017,Retired and Canceled,Transmission and Distribution Deferral
+2017,Retired and Canceled,System Peak Shaving
+2017,Retired and Canceled,Load Management
+2017,Retired and Canceled,Voltage or Reactive Power Support
+2017,Retired and Canceled,Backup Power
+2017,Retired and Canceled,Excess Wind and Solar Generation
+2018,Operable,Utility ID
+2018,Operable,Utility Name
+2018,Operable,Plant Code
+2018,Operable,Plant Name
+2018,Operable,State
+2018,Operable,County
+2018,Operable,Generator ID
+2018,Operable,Status
+2018,Operable,Technology
+2018,Operable,Prime Mover
+2018,Operable,Sector Name
+2018,Operable,Sector
+2018,Operable,Nameplate Capacity (MW)
+2018,Operable,Summer Capacity (MW)
+2018,Operable,Winter Capacity (MW)
+2018,Operable,Operating Month
+2018,Operable,Operating Year
+2018,Operable,Nameplate Energy Capacity (MWh)
+2018,Operable,Maximum Charge Rate (MW)
+2018,Operable,Maximum Discharge Rate (MW)
+2018,Operable,Storage Technology 1
+2018,Operable,Storage Technology 2
+2018,Operable,Storage Technology 3
+2018,Operable,Storage Technology 4
+2018,Operable,Nameplate Reactive Power Rating
+2018,Operable,Storage Enclosure Type
+2018,Operable,Arbitrage
+2018,Operable,Frequency Regulation
+2018,Operable,Load Following
+2018,Operable,Ramping / Spinning Reserve
+2018,Operable,Co-Located Renewable Firming
+2018,Operable,Transmission and Distribution Deferral
+2018,Operable,System Peak Shaving
+2018,Operable,Load Management
+2018,Operable,Voltage or Reactive Power Support
+2018,Operable,Backup Power
+2018,Operable,Excess Wind and Solar Generation
+2018,Retired and Canceled,Utility ID
+2018,Retired and Canceled,Utility Name
+2018,Retired and Canceled,Plant Code
+2018,Retired and Canceled,Plant Name
+2018,Retired and Canceled,State
+2018,Retired and Canceled,County
+2018,Retired and Canceled,Generator ID
+2018,Retired and Canceled,Status
+2018,Retired and Canceled,Technology
+2018,Retired and Canceled,Prime Mover
+2018,Retired and Canceled,Sector Name
+2018,Retired and Canceled,Sector
+2018,Retired and Canceled,Nameplate Capacity (MW)
+2018,Retired and Canceled,Summer Capacity (MW)
+2018,Retired and Canceled,Winter Capacity (MW)
+2018,Retired and Canceled,Operating Month
+2018,Retired and Canceled,Operating Year
+2018,Retired and Canceled,Retirement Month
+2018,Retired and Canceled,Retirement Year
+2018,Retired and Canceled,Nameplate Energy Capacity (MWh)
+2018,Retired and Canceled,Maximum Charge Rate (MW)
+2018,Retired and Canceled,Maximum Discharge Rate (MW)
+2018,Retired and Canceled,Storage Technology 1
+2018,Retired and Canceled,Storage Technology 2
+2018,Retired and Canceled,Storage Technology 3
+2018,Retired and Canceled,Storage Technology 4
+2018,Retired and Canceled,Nameplate Reactive Power Rating
+2018,Retired and Canceled,Storage Enclosure Type
+2018,Retired and Canceled,Arbitrage
+2018,Retired and Canceled,Frequency Regulation
+2018,Retired and Canceled,Load Following
+2018,Retired and Canceled,Ramping / Spinning Reserve
+2018,Retired and Canceled,Co-Located Renewable Firming
+2018,Retired and Canceled,Transmission and Distribution Deferral
+2018,Retired and Canceled,System Peak Shaving
+2018,Retired and Canceled,Load Management
+2018,Retired and Canceled,Voltage or Reactive Power Support
+2018,Retired and Canceled,Backup Power
+2018,Retired and Canceled,Excess Wind and Solar Generation
+2019,Operable,Utility ID
+2019,Operable,Utility Name
+2019,Operable,Plant Code
+2019,Operable,Plant Name
+2019,Operable,State
+2019,Operable,County
+2019,Operable,Generator ID
+2019,Operable,Status
+2019,Operable,Technology
+2019,Operable,Prime Mover
+2019,Operable,Sector Name
+2019,Operable,Sector
+2019,Operable,Nameplate Capacity (MW)
+2019,Operable,Summer Capacity (MW)
+2019,Operable,Winter Capacity (MW)
+2019,Operable,Operating Month
+2019,Operable,Operating Year
+2019,Operable,Nameplate Energy Capacity (MWh)
+2019,Operable,Maximum Charge Rate (MW)
+2019,Operable,Maximum Discharge Rate (MW)
+2019,Operable,Storage Technology 1
+2019,Operable,Storage Technology 2
+2019,Operable,Storage Technology 3
+2019,Operable,Storage Technology 4
+2019,Operable,Nameplate Reactive Power Rating
+2019,Operable,Storage Enclosure Type
+2019,Operable,Arbitrage
+2019,Operable,Frequency Regulation
+2019,Operable,Load Following
+2019,Operable,Ramping / Spinning Reserve
+2019,Operable,Co-Located Renewable Firming
+2019,Operable,Transmission and Distribution Deferral
+2019,Operable,System Peak Shaving
+2019,Operable,Load Management
+2019,Operable,Voltage or Reactive Power Support
+2019,Operable,Backup Power
+2019,Operable,Excess Wind and Solar Generation
+2019,Retired and Canceled,Utility ID
+2019,Retired and Canceled,Utility Name
+2019,Retired and Canceled,Plant Code
+2019,Retired and Canceled,Plant Name
+2019,Retired and Canceled,State
+2019,Retired and Canceled,County
+2019,Retired and Canceled,Generator ID
+2019,Retired and Canceled,Status
+2019,Retired and Canceled,Technology
+2019,Retired and Canceled,Prime Mover
+2019,Retired and Canceled,Sector Name
+2019,Retired and Canceled,Sector
+2019,Retired and Canceled,Nameplate Capacity (MW)
+2019,Retired and Canceled,Summer Capacity (MW)
+2019,Retired and Canceled,Winter Capacity (MW)
+2019,Retired and Canceled,Operating Month
+2019,Retired and Canceled,Operating Year
+2019,Retired and Canceled,Retirement Month
+2019,Retired and Canceled,Retirement Year
+2019,Retired and Canceled,Nameplate Energy Capacity (MWh)
+2019,Retired and Canceled,Maximum Charge Rate (MW)
+2019,Retired and Canceled,Maximum Discharge Rate (MW)
+2019,Retired and Canceled,Storage Technology 1
+2019,Retired and Canceled,Storage Technology 2
+2019,Retired and Canceled,Storage Technology 3
+2019,Retired and Canceled,Storage Technology 4
+2019,Retired and Canceled,Nameplate Reactive Power Rating
+2019,Retired and Canceled,Storage Enclosure Type
+2019,Retired and Canceled,Arbitrage
+2019,Retired and Canceled,Frequency Regulation
+2019,Retired and Canceled,Load Following
+2019,Retired and Canceled,Ramping / Spinning Reserve
+2019,Retired and Canceled,Co-Located Renewable Firming
+2019,Retired and Canceled,Transmission and Distribution Deferral
+2019,Retired and Canceled,System Peak Shaving
+2019,Retired and Canceled,Load Management
+2019,Retired and Canceled,Voltage or Reactive Power Support
+2019,Retired and Canceled,Backup Power
+2019,Retired and Canceled,Excess Wind and Solar Generation
+2020,Operable,Utility ID
+2020,Operable,Utility Name
+2020,Operable,Plant Code
+2020,Operable,Plant Name
+2020,Operable,State
+2020,Operable,County
+2020,Operable,Generator ID
+2020,Operable,Status
+2020,Operable,Technology
+2020,Operable,Prime Mover
+2020,Operable,Sector Name
+2020,Operable,Sector
+2020,Operable,Nameplate Capacity (MW)
+2020,Operable,Summer Capacity (MW)
+2020,Operable,Winter Capacity (MW)
+2020,Operable,Operating Month
+2020,Operable,Operating Year
+2020,Operable,Nameplate Energy Capacity (MWh)
+2020,Operable,Maximum Charge Rate (MW)
+2020,Operable,Maximum Discharge Rate (MW)
+2020,Operable,Storage Technology 1
+2020,Operable,Storage Technology 2
+2020,Operable,Storage Technology 3
+2020,Operable,Storage Technology 4
+2020,Operable,Nameplate Reactive Power Rating
+2020,Operable,Storage Enclosure Type
+2020,Operable,Arbitrage
+2020,Operable,Frequency Regulation
+2020,Operable,Load Following
+2020,Operable,Ramping / Spinning Reserve
+2020,Operable,Co-Located Renewable Firming
+2020,Operable,Transmission and Distribution Deferral
+2020,Operable,System Peak Shaving
+2020,Operable,Load Management
+2020,Operable,Voltage or Reactive Power Support
+2020,Operable,Backup Power
+2020,Operable,Excess Wind and Solar Generation
+2020,Retired and Canceled,Utility ID
+2020,Retired and Canceled,Utility Name
+2020,Retired and Canceled,Plant Code
+2020,Retired and Canceled,Plant Name
+2020,Retired and Canceled,State
+2020,Retired and Canceled,County
+2020,Retired and Canceled,Generator ID
+2020,Retired and Canceled,Status
+2020,Retired and Canceled,Technology
+2020,Retired and Canceled,Prime Mover
+2020,Retired and Canceled,Sector Name
+2020,Retired and Canceled,Sector
+2020,Retired and Canceled,Nameplate Capacity (MW)
+2020,Retired and Canceled,Summer Capacity (MW)
+2020,Retired and Canceled,Winter Capacity (MW)
+2020,Retired and Canceled,Operating Month
+2020,Retired and Canceled,Operating Year
+2020,Retired and Canceled,Retirement Month
+2020,Retired and Canceled,Retirement Year
+2020,Retired and Canceled,Nameplate Energy Capacity (MWh)
+2020,Retired and Canceled,Maximum Charge Rate (MW)
+2020,Retired and Canceled,Maximum Discharge Rate (MW)
+2020,Retired and Canceled,Storage Technology 1
+2020,Retired and Canceled,Storage Technology 2
+2020,Retired and Canceled,Storage Technology 3
+2020,Retired and Canceled,Storage Technology 4
+2020,Retired and Canceled,Nameplate Reactive Power Rating
+2020,Retired and Canceled,Storage Enclosure Type
+2020,Retired and Canceled,Arbitrage
+2020,Retired and Canceled,Frequency Regulation
+2020,Retired and Canceled,Load Following
+2020,Retired and Canceled,Ramping / Spinning Reserve
+2020,Retired and Canceled,Co-Located Renewable Firming
+2020,Retired and Canceled,Transmission and Distribution Deferral
+2020,Retired and Canceled,System Peak Shaving
+2020,Retired and Canceled,Load Management
+2020,Retired and Canceled,Voltage or Reactive Power Support
+2020,Retired and Canceled,Backup Power
+2020,Retired and Canceled,Excess Wind and Solar Generation
+2021,Operable,Utility ID
+2021,Operable,Utility Name
+2021,Operable,Plant Code
+2021,Operable,Plant Name
+2021,Operable,State
+2021,Operable,County
+2021,Operable,Generator ID
+2021,Operable,Status
+2021,Operable,Technology
+2021,Operable,Prime Mover
+2021,Operable,Sector Name
+2021,Operable,Sector
+2021,Operable,Nameplate Capacity (MW)
+2021,Operable,Summer Capacity (MW)
+2021,Operable,Winter Capacity (MW)
+2021,Operable,Operating Month
+2021,Operable,Operating Year
+2021,Operable,Nameplate Energy Capacity (MWh)
+2021,Operable,Maximum Charge Rate (MW)
+2021,Operable,Maximum Discharge Rate (MW)
+2021,Operable,Storage Technology 1
+2021,Operable,Storage Technology 2
+2021,Operable,Storage Technology 3
+2021,Operable,Storage Technology 4
+2021,Operable,Nameplate Reactive Power Rating
+2021,Operable,Storage Enclosure Type
+2021,Operable,Arbitrage
+2021,Operable,Frequency Regulation
+2021,Operable,Load Following
+2021,Operable,Ramping / Spinning Reserve
+2021,Operable,Co-Located Renewable Firming
+2021,Operable,Transmission and Distribution Deferral
+2021,Operable,System Peak Shaving
+2021,Operable,Load Management
+2021,Operable,Voltage or Reactive Power Support
+2021,Operable,Backup Power
+2021,Operable,Excess Wind and Solar Generation
+2021,Retired and Canceled,Utility ID
+2021,Retired and Canceled,Utility Name
+2021,Retired and Canceled,Plant Code
+2021,Retired and Canceled,Plant Name
+2021,Retired and Canceled,State
+2021,Retired and Canceled,County
+2021,Retired and Canceled,Generator ID
+2021,Retired and Canceled,Status
+2021,Retired and Canceled,Technology
+2021,Retired and Canceled,Prime Mover
+2021,Retired and Canceled,Sector Name
+2021,Retired and Canceled,Sector
+2021,Retired and Canceled,Nameplate Capacity (MW)
+2021,Retired and Canceled,Summer Capacity (MW)
+2021,Retired and Canceled,Winter Capacity (MW)
+2021,Retired and Canceled,Operating Month
+2021,Retired and Canceled,Operating Year
+2021,Retired and Canceled,Retirement Month
+2021,Retired and Canceled,Retirement Year
+2021,Retired and Canceled,Nameplate Energy Capacity (MWh)
+2021,Retired and Canceled,Maximum Charge Rate (MW)
+2021,Retired and Canceled,Maximum Discharge Rate (MW)
+2021,Retired and Canceled,Storage Technology 1
+2021,Retired and Canceled,Storage Technology 2
+2021,Retired and Canceled,Storage Technology 3
+2021,Retired and Canceled,Storage Technology 4
+2021,Retired and Canceled,Nameplate Reactive Power Rating
+2021,Retired and Canceled,Storage Enclosure Type
+2021,Retired and Canceled,Arbitrage
+2021,Retired and Canceled,Frequency Regulation
+2021,Retired and Canceled,Load Following
+2021,Retired and Canceled,Ramping / Spinning Reserve
+2021,Retired and Canceled,Co-Located Renewable Firming
+2021,Retired and Canceled,Transmission and Distribution Deferral
+2021,Retired and Canceled,System Peak Shaving
+2021,Retired and Canceled,Load Management
+2021,Retired and Canceled,Voltage or Reactive Power Support
+2021,Retired and Canceled,Backup Power
+2021,Retired and Canceled,Excess Wind and Solar Generation
+2022,Operable,Utility ID
+2022,Operable,Utility Name
+2022,Operable,Plant Code
+2022,Operable,Plant Name
+2022,Operable,State
+2022,Operable,County
+2022,Operable,Generator ID
+2022,Operable,Status
+2022,Operable,Technology
+2022,Operable,Prime Mover
+2022,Operable,Sector Name
+2022,Operable,Sector
+2022,Operable,Nameplate Capacity (MW)
+2022,Operable,Summer Capacity (MW)
+2022,Operable,Winter Capacity (MW)
+2022,Operable,Operating Month
+2022,Operable,Operating Year
+2022,Operable,Nameplate Energy Capacity (MWh)
+2022,Operable,Maximum Charge Rate (MW)
+2022,Operable,Maximum Discharge Rate (MW)
+2022,Operable,Storage Technology 1
+2022,Operable,Storage Technology 2
+2022,Operable,Storage Technology 3
+2022,Operable,Storage Technology 4
+2022,Operable,Nameplate Reactive Power Rating
+2022,Operable,Storage Enclosure Type
+2022,Operable,Arbitrage
+2022,Operable,Frequency Regulation
+2022,Operable,Load Following
+2022,Operable,Ramping / Spinning Reserve
+2022,Operable,Co-Located Renewable Firming
+2022,Operable,Transmission and Distribution Deferral
+2022,Operable,System Peak Shaving
+2022,Operable,Load Management
+2022,Operable,Voltage or Reactive Power Support
+2022,Operable,Backup Power
+2022,Operable,Excess Wind and Solar Generation
+2022,Retired and Canceled,Utility ID
+2022,Retired and Canceled,Utility Name
+2022,Retired and Canceled,Plant Code
+2022,Retired and Canceled,Plant Name
+2022,Retired and Canceled,State
+2022,Retired and Canceled,County
+2022,Retired and Canceled,Generator ID
+2022,Retired and Canceled,Status
+2022,Retired and Canceled,Technology
+2022,Retired and Canceled,Prime Mover
+2022,Retired and Canceled,Sector Name
+2022,Retired and Canceled,Sector
+2022,Retired and Canceled,Nameplate Capacity (MW)
+2022,Retired and Canceled,Summer Capacity (MW)
+2022,Retired and Canceled,Winter Capacity (MW)
+2022,Retired and Canceled,Operating Month
+2022,Retired and Canceled,Operating Year
+2022,Retired and Canceled,Retirement Month
+2022,Retired and Canceled,Retirement Year
+2022,Retired and Canceled,Nameplate Energy Capacity (MWh)
+2022,Retired and Canceled,Maximum Charge Rate (MW)
+2022,Retired and Canceled,Maximum Discharge Rate (MW)
+2022,Retired and Canceled,Storage Technology 1
+2022,Retired and Canceled,Storage Technology 2
+2022,Retired and Canceled,Storage Technology 3
+2022,Retired and Canceled,Storage Technology 4
+2022,Retired and Canceled,Nameplate Reactive Power Rating
+2022,Retired and Canceled,Storage Enclosure Type
+2022,Retired and Canceled,Arbitrage
+2022,Retired and Canceled,Frequency Regulation
+2022,Retired and Canceled,Load Following
+2022,Retired and Canceled,Ramping / Spinning Reserve
+2022,Retired and Canceled,Co-Located Renewable Firming
+2022,Retired and Canceled,Transmission and Distribution Deferral
+2022,Retired and Canceled,System Peak Shaving
+2022,Retired and Canceled,Load Management
+2022,Retired and Canceled,Voltage or Reactive Power Support
+2022,Retired and Canceled,Backup Power
+2022,Retired and Canceled,Excess Wind and Solar Generation
+2023,Operable,Utility ID
+2023,Operable,Utility Name
+2023,Operable,Plant Code
+2023,Operable,Plant Name
+2023,Operable,State
+2023,Operable,County
+2023,Operable,Generator ID
+2023,Operable,Status
+2023,Operable,Technology
+2023,Operable,Prime Mover
+2023,Operable,Sector Name
+2023,Operable,Sector
+2023,Operable,Nameplate Capacity (MW)
+2023,Operable,Summer Capacity (MW)
+2023,Operable,Winter Capacity (MW)
+2023,Operable,Operating Month
+2023,Operable,Operating Year
+2023,Operable,Nameplate Energy Capacity (MWh)
+2023,Operable,Maximum Charge Rate (MW)
+2023,Operable,Maximum Discharge Rate (MW)
+2023,Operable,Storage Technology 1
+2023,Operable,Storage Technology 2
+2023,Operable,Storage Technology 3
+2023,Operable,Storage Technology 4
+2023,Operable,Nameplate Reactive Power Rating
+2023,Operable,Storage Enclosure Type
+2023,Operable,Arbitrage
+2023,Operable,Frequency Regulation
+2023,Operable,Load Following
+2023,Operable,Ramping / Spinning Reserve
+2023,Operable,Co-Located Renewable Firming
+2023,Operable,Transmission and Distribution Deferral
+2023,Operable,System Peak Shaving
+2023,Operable,Load Management
+2023,Operable,Voltage or Reactive Power Support
+2023,Operable,Backup Power
+2023,Operable,Excess Wind and Solar Generation
+2023,Operable,AC Coupled
+2023,Operable,DC Coupled
+2023,Operable,DC Tightly Coupled
+2023,Operable,Independent
+2023,Operable,Direct Support of Another Unit
+2023,Operable,Direct Support Plant ID 1
+2023,Operable,Direct Support Gen ID 1
+2023,Operable,Direct Support Plant ID 2
+2023,Operable,Direct Support Gen ID 2
+2023,Operable,Direct Support Plant ID 3
+2023,Operable,Direct Support Gen ID 3
+2023,Operable,Support T&D Asset
+2023,Proposed,Utility ID
+2023,Proposed,Utility Name
+2023,Proposed,Plant Code
+2023,Proposed,Plant Name
+2023,Proposed,State
+2023,Proposed,County
+2023,Proposed,Generator ID
+2023,Proposed,Status
+2023,Proposed,Technology
+2023,Proposed,Prime Mover
+2023,Proposed,Sector Name
+2023,Proposed,Sector
+2023,Proposed,Nameplate Capacity (MW)
+2023,Proposed,Summer Capacity (MW)
+2023,Proposed,Winter Capacity (MW)
+2023,Proposed,Current Month
+2023,Proposed,Current Year
+2023,Proposed,Nameplate Energy Capacity (MWh)
+2023,Proposed,Maximum Charge Rate (MW)
+2023,Proposed,Maximum Discharge Rate (MW)
+2023,Proposed,Storage Technology 1
+2023,Proposed,Storage Technology 2
+2023,Proposed,Storage Technology 3
+2023,Proposed,Storage Technology 4
+2023,Proposed,Nameplate Reactive Power Rating
+2023,Proposed,Storage Enclosure Type
+2023,Proposed,Arbitrage
+2023,Proposed,Frequency Regulation
+2023,Proposed,Load Following
+2023,Proposed,Ramping / Spinning Reserve
+2023,Proposed,Co-Located Renewable Firming
+2023,Proposed,Transmission and Distribution Deferral
+2023,Proposed,System Peak Shaving
+2023,Proposed,Load Management
+2023,Proposed,Voltage or Reactive Power Support
+2023,Proposed,Backup Power
+2023,Proposed,Excess Wind and Solar Generation
+2023,Proposed,AC Coupled
+2023,Proposed,DC Coupled
+2023,Proposed,DC Tightly Coupled
+2023,Proposed,Independent
+2023,Proposed,Direct Support of Another Unit
+2023,Proposed,Direct Support Plant ID 1
+2023,Proposed,Direct Support Gen ID 1
+2023,Proposed,Direct Support Plant ID 2
+2023,Proposed,Direct Support Gen ID 2
+2023,Proposed,Direct Support Plant ID 3
+2023,Proposed,Direct Support Gen ID 3
+2023,Proposed,Support T&D Asset
+2023,Retired and Canceled,Utility ID
+2023,Retired and Canceled,Utility Name
+2023,Retired and Canceled,Plant Code
+2023,Retired and Canceled,Plant Name
+2023,Retired and Canceled,State
+2023,Retired and Canceled,County
+2023,Retired and Canceled,Generator ID
+2023,Retired and Canceled,Status
+2023,Retired and Canceled,Technology
+2023,Retired and Canceled,Prime Mover
+2023,Retired and Canceled,Sector Name
+2023,Retired and Canceled,Sector
+2023,Retired and Canceled,Nameplate Capacity (MW)
+2023,Retired and Canceled,Summer Capacity (MW)
+2023,Retired and Canceled,Winter Capacity (MW)
+2023,Retired and Canceled,Operating Month
+2023,Retired and Canceled,Operating Year
+2023,Retired and Canceled,Retirement Month
+2023,Retired and Canceled,Retirement Year
+2023,Retired and Canceled,Nameplate Energy Capacity (MWh)
+2023,Retired and Canceled,Maximum Charge Rate (MW)
+2023,Retired and Canceled,Maximum Discharge Rate (MW)
+2023,Retired and Canceled,Storage Technology 1
+2023,Retired and Canceled,Storage Technology 2
+2023,Retired and Canceled,Storage Technology 3
+2023,Retired and Canceled,Storage Technology 4
+2023,Retired and Canceled,Nameplate Reactive Power Rating
+2023,Retired and Canceled,Storage Enclosure Type
+2023,Retired and Canceled,Arbitrage
+2023,Retired and Canceled,Frequency Regulation
+2023,Retired and Canceled,Load Following
+2023,Retired and Canceled,Ramping / Spinning Reserve
+2023,Retired and Canceled,Co-Located Renewable Firming
+2023,Retired and Canceled,Transmission and Distribution Deferral
+2023,Retired and Canceled,System Peak Shaving
+2023,Retired and Canceled,Load Management
+2023,Retired and Canceled,Voltage or Reactive Power Support
+2023,Retired and Canceled,Backup Power
+2023,Retired and Canceled,Excess Wind and Solar Generation
+2023,Retired and Canceled,AC Coupled
+2023,Retired and Canceled,DC Coupled
+2023,Retired and Canceled,DC Tightly Coupled
+2023,Retired and Canceled,Independent
+2023,Retired and Canceled,Direct Support of Another Unit
+2023,Retired and Canceled,Direct Support Plant ID 1
+2023,Retired and Canceled,Direct Support Gen ID 1
+2023,Retired and Canceled,Direct Support Plant ID 2
+2023,Retired and Canceled,Direct Support Gen ID 2
+2023,Retired and Canceled,Direct Support Plant ID 3
+2023,Retired and Canceled,Direct Support Gen ID 3
+2023,Retired and Canceled,Support T&D Asset
+2024,Operable,Utility ID
+2024,Operable,Utility Name
+2024,Operable,Plant Code
+2024,Operable,Plant Name
+2024,Operable,State
+2024,Operable,County
+2024,Operable,Generator ID
+2024,Operable,Status
+2024,Operable,Technology
+2024,Operable,Prime Mover
+2024,Operable,Sector Name
+2024,Operable,Sector
+2024,Operable,Nameplate Capacity (MW)
+2024,Operable,Summer Capacity (MW)
+2024,Operable,Winter Capacity (MW)
+2024,Operable,Operating Month
+2024,Operable,Operating Year
+2024,Operable,Nameplate Energy Capacity (MWh)
+2024,Operable,Maximum Charge Rate (MW)
+2024,Operable,Maximum Discharge Rate (MW)
+2024,Operable,Storage Technology 1
+2024,Operable,Storage Technology 2
+2024,Operable,Storage Technology 3
+2024,Operable,Storage Technology 4
+2024,Operable,Nameplate Reactive Power Rating
+2024,Operable,Storage Enclosure Type
+2024,Operable,Arbitrage
+2024,Operable,Frequency Regulation
+2024,Operable,Load Following
+2024,Operable,Ramping / Spinning Reserve
+2024,Operable,Co-Located Renewable Firming
+2024,Operable,Transmission and Distribution Deferral
+2024,Operable,System Peak Shaving
+2024,Operable,Load Management
+2024,Operable,Voltage or Reactive Power Support
+2024,Operable,Backup Power
+2024,Operable,Excess Wind and Solar Generation
+2024,Operable,AC Coupled
+2024,Operable,DC Coupled
+2024,Operable,DC Tightly Coupled
+2024,Operable,Independent
+2024,Operable,Direct Support of Another Unit
+2024,Operable,Direct Support Plant ID 1
+2024,Operable,Direct Support Gen ID 1
+2024,Operable,Direct Support Plant ID 2
+2024,Operable,Direct Support Gen ID 2
+2024,Operable,Direct Support Plant ID 3
+2024,Operable,Direct Support Gen ID 3
+2024,Operable,Support T&D Asset
+2024,Proposed,Utility ID
+2024,Proposed,Utility Name
+2024,Proposed,Plant Code
+2024,Proposed,Plant Name
+2024,Proposed,State
+2024,Proposed,County
+2024,Proposed,Generator ID
+2024,Proposed,Status
+2024,Proposed,Technology
+2024,Proposed,Prime Mover
+2024,Proposed,Sector Name
+2024,Proposed,Sector
+2024,Proposed,Nameplate Capacity (MW)
+2024,Proposed,Summer Capacity (MW)
+2024,Proposed,Winter Capacity (MW)
+2024,Proposed,Current Month
+2024,Proposed,Current Year
+2024,Proposed,Nameplate Energy Capacity (MWh)
+2024,Proposed,Maximum Charge Rate (MW)
+2024,Proposed,Maximum Discharge Rate (MW)
+2024,Proposed,Storage Technology 1
+2024,Proposed,Storage Technology 2
+2024,Proposed,Storage Technology 3
+2024,Proposed,Storage Technology 4
+2024,Proposed,Nameplate Reactive Power Rating
+2024,Proposed,Storage Enclosure Type
+2024,Proposed,Arbitrage
+2024,Proposed,Frequency Regulation
+2024,Proposed,Load Following
+2024,Proposed,Ramping / Spinning Reserve
+2024,Proposed,Co-Located Renewable Firming
+2024,Proposed,Transmission and Distribution Deferral
+2024,Proposed,System Peak Shaving
+2024,Proposed,Load Management
+2024,Proposed,Voltage or Reactive Power Support
+2024,Proposed,Backup Power
+2024,Proposed,Excess Wind and Solar Generation
+2024,Proposed,AC Coupled
+2024,Proposed,DC Coupled
+2024,Proposed,DC Tightly Coupled
+2024,Proposed,Independent
+2024,Proposed,Direct Support of Another Unit
+2024,Proposed,Direct Support Plant ID 1
+2024,Proposed,Direct Support Gen ID 1
+2024,Proposed,Direct Support Plant ID 2
+2024,Proposed,Direct Support Gen ID 2
+2024,Proposed,Direct Support Plant ID 3
+2024,Proposed,Direct Support Gen ID 3
+2024,Proposed,Support T&D Asset
+2024,Retired and Canceled,Utility ID
+2024,Retired and Canceled,Utility Name
+2024,Retired and Canceled,Plant Code
+2024,Retired and Canceled,Plant Name
+2024,Retired and Canceled,State
+2024,Retired and Canceled,County
+2024,Retired and Canceled,Generator ID
+2024,Retired and Canceled,Status
+2024,Retired and Canceled,Technology
+2024,Retired and Canceled,Prime Mover
+2024,Retired and Canceled,Sector Name
+2024,Retired and Canceled,Sector
+2024,Retired and Canceled,Nameplate Capacity (MW)
+2024,Retired and Canceled,Summer Capacity (MW)
+2024,Retired and Canceled,Winter Capacity (MW)
+2024,Retired and Canceled,Operating Month
+2024,Retired and Canceled,Operating Year
+2024,Retired and Canceled,Retirement Month
+2024,Retired and Canceled,Retirement Year
+2024,Retired and Canceled,Nameplate Energy Capacity (MWh)
+2024,Retired and Canceled,Maximum Charge Rate (MW)
+2024,Retired and Canceled,Maximum Discharge Rate (MW)
+2024,Retired and Canceled,Storage Technology 1
+2024,Retired and Canceled,Storage Technology 2
+2024,Retired and Canceled,Storage Technology 3
+2024,Retired and Canceled,Storage Technology 4
+2024,Retired and Canceled,Nameplate Reactive Power Rating
+2024,Retired and Canceled,Storage Enclosure Type
+2024,Retired and Canceled,Arbitrage
+2024,Retired and Canceled,Frequency Regulation
+2024,Retired and Canceled,Load Following
+2024,Retired and Canceled,Ramping / Spinning Reserve
+2024,Retired and Canceled,Co-Located Renewable Firming
+2024,Retired and Canceled,Transmission and Distribution Deferral
+2024,Retired and Canceled,System Peak Shaving
+2024,Retired and Canceled,Load Management
+2024,Retired and Canceled,Voltage or Reactive Power Support
+2024,Retired and Canceled,Backup Power
+2024,Retired and Canceled,Excess Wind and Solar Generation
+2024,Retired and Canceled,AC Coupled
+2024,Retired and Canceled,DC Coupled
+2024,Retired and Canceled,DC Tightly Coupled
+2024,Retired and Canceled,Independent
+2024,Retired and Canceled,Direct Support of Another Unit
+2024,Retired and Canceled,Direct Support Plant ID 1
+2024,Retired and Canceled,Direct Support Gen ID 1
+2024,Retired and Canceled,Direct Support Plant ID 2
+2024,Retired and Canceled,Direct Support Gen ID 2
+2024,Retired and Canceled,Direct Support Plant ID 3
+2024,Retired and Canceled,Direct Support Gen ID 3
+2024,Retired and Canceled,Support T&D Asset
+2025,Operable,Utility ID
+2025,Operable,Utility Name
+2025,Operable,Plant Code
+2025,Operable,Plant Name
+2025,Operable,State
+2025,Operable,County
+2025,Operable,Generator ID
+2025,Operable,Status
+2025,Operable,Technology
+2025,Operable,Prime Mover
+2025,Operable,Sector Name
+2025,Operable,Sector
+2025,Operable,Nameplate Capacity (MW)
+2025,Operable,Summer Capacity (MW)
+2025,Operable,Winter Capacity (MW)
+2025,Operable,Operating Month
+2025,Operable,Operating Year
+2025,Operable,Nameplate Energy Capacity (MWh)
+2025,Operable,Maximum Charge Rate (MW)
+2025,Operable,Maximum Discharge Rate (MW)
+2025,Operable,Storage Technology 1
+2025,Operable,Storage Technology 2
+2025,Operable,Storage Technology 3
+2025,Operable,Storage Technology 4
+2025,Operable,Nameplate Reactive Power Rating
+2025,Operable,Storage Enclosure Type
+2025,Operable,Arbitrage
+2025,Operable,Frequency Regulation
+2025,Operable,Load Following
+2025,Operable,Ramping / Spinning Reserve
+2025,Operable,Co-Located Renewable Firming
+2025,Operable,Transmission and Distribution Deferral
+2025,Operable,System Peak Shaving
+2025,Operable,Load Management
+2025,Operable,Voltage or Reactive Power Support
+2025,Operable,Backup Power
+2025,Operable,Excess Wind and Solar Generation
+2025,Operable,AC Coupled
+2025,Operable,DC Coupled
+2025,Operable,DC Tightly Coupled
+2025,Operable,Independent
+2025,Operable,Direct Support of Another Unit
+2025,Operable,Direct Support Plant ID 1
+2025,Operable,Direct Support Gen ID 1
+2025,Operable,Direct Support Plant ID 2
+2025,Operable,Direct Support Gen ID 2
+2025,Operable,Direct Support Plant ID 3
+2025,Operable,Direct Support Gen ID 3
+2025,Operable,Support T&D Asset
+2025,Proposed,Utility ID
+2025,Proposed,Utility Name
+2025,Proposed,Plant Code
+2025,Proposed,Plant Name
+2025,Proposed,State
+2025,Proposed,County
+2025,Proposed,Generator ID
+2025,Proposed,Status
+2025,Proposed,Technology
+2025,Proposed,Prime Mover
+2025,Proposed,Sector Name
+2025,Proposed,Sector
+2025,Proposed,Nameplate Capacity (MW)
+2025,Proposed,Summer Capacity (MW)
+2025,Proposed,Winter Capacity (MW)
+2025,Proposed,Current Month
+2025,Proposed,Current Year
+2025,Proposed,Nameplate Energy Capacity (MWh)
+2025,Proposed,Maximum Charge Rate (MW)
+2025,Proposed,Maximum Discharge Rate (MW)
+2025,Proposed,Storage Technology 1
+2025,Proposed,Storage Technology 2
+2025,Proposed,Storage Technology 3
+2025,Proposed,Storage Technology 4
+2025,Proposed,Nameplate Reactive Power Rating
+2025,Proposed,Storage Enclosure Type
+2025,Proposed,Arbitrage
+2025,Proposed,Frequency Regulation
+2025,Proposed,Load Following
+2025,Proposed,Ramping / Spinning Reserve
+2025,Proposed,Co-Located Renewable Firming
+2025,Proposed,Transmission and Distribution Deferral
+2025,Proposed,System Peak Shaving
+2025,Proposed,Load Management
+2025,Proposed,Voltage or Reactive Power Support
+2025,Proposed,Backup Power
+2025,Proposed,Excess Wind and Solar Generation
+2025,Proposed,AC Coupled
+2025,Proposed,DC Coupled
+2025,Proposed,DC Tightly Coupled
+2025,Proposed,Independent
+2025,Proposed,Direct Support of Another Unit
+2025,Proposed,Direct Support Plant ID 1
+2025,Proposed,Direct Support Gen ID 1
+2025,Proposed,Direct Support Plant ID 2
+2025,Proposed,Direct Support Gen ID 2
+2025,Proposed,Direct Support Plant ID 3
+2025,Proposed,Direct Support Gen ID 3
+2025,Proposed,Support T&D Asset
+2025,Retired and Canceled,Utility ID
+2025,Retired and Canceled,Utility Name
+2025,Retired and Canceled,Plant Code
+2025,Retired and Canceled,Plant Name
+2025,Retired and Canceled,State
+2025,Retired and Canceled,County
+2025,Retired and Canceled,Generator ID
+2025,Retired and Canceled,Status
+2025,Retired and Canceled,Technology
+2025,Retired and Canceled,Prime Mover
+2025,Retired and Canceled,Sector Name
+2025,Retired and Canceled,Sector
+2025,Retired and Canceled,Nameplate Capacity (MW)
+2025,Retired and Canceled,Summer Capacity (MW)
+2025,Retired and Canceled,Winter Capacity (MW)
+2025,Retired and Canceled,Operating Month
+2025,Retired and Canceled,Operating Year
+2025,Retired and Canceled,Retirement Month
+2025,Retired and Canceled,Retirement Year
+2025,Retired and Canceled,Nameplate Energy Capacity (MWh)
+2025,Retired and Canceled,Maximum Charge Rate (MW)
+2025,Retired and Canceled,Maximum Discharge Rate (MW)
+2025,Retired and Canceled,Storage Technology 1
+2025,Retired and Canceled,Storage Technology 2
+2025,Retired and Canceled,Storage Technology 3
+2025,Retired and Canceled,Storage Technology 4
+2025,Retired and Canceled,Nameplate Reactive Power Rating
+2025,Retired and Canceled,Storage Enclosure Type
+2025,Retired and Canceled,Arbitrage
+2025,Retired and Canceled,Frequency Regulation
+2025,Retired and Canceled,Load Following
+2025,Retired and Canceled,Ramping / Spinning Reserve
+2025,Retired and Canceled,Co-Located Renewable Firming
+2025,Retired and Canceled,Transmission and Distribution Deferral
+2025,Retired and Canceled,System Peak Shaving
+2025,Retired and Canceled,Load Management
+2025,Retired and Canceled,Voltage or Reactive Power Support
+2025,Retired and Canceled,Backup Power
+2025,Retired and Canceled,Excess Wind and Solar Generation
+2025,Retired and Canceled,AC Coupled
+2025,Retired and Canceled,DC Coupled
+2025,Retired and Canceled,DC Tightly Coupled
+2025,Retired and Canceled,Independent
+2025,Retired and Canceled,Direct Support of Another Unit
+2025,Retired and Canceled,Direct Support Plant ID 1
+2025,Retired and Canceled,Direct Support Gen ID 1
+2025,Retired and Canceled,Direct Support Plant ID 2
+2025,Retired and Canceled,Direct Support Gen ID 2
+2025,Retired and Canceled,Direct Support Plant ID 3
+2025,Retired and Canceled,Direct Support Gen ID 3
+2025,Retired and Canceled,Support T&D Asset

@@ -1,0 +1,88 @@
+owner_id,parent_company,basis,confidence,source_url,note
+6452,NextEra Energy,utility_holding,high,https://www.investor.nexteraenergy.com/,Investor-owned utility; parent = listed holding company (see parent's Form 10-K)
+17609,Edison International,utility_holding,high,https://www.edison.com/,Investor-owned utility; parent = listed holding company (see parent's Form 10-K)
+16609,Sempra,utility_holding,high,https://www.sempra.com/,Investor-owned utility; parent = listed holding company (see parent's Form 10-K)
+14328,PG&E Corporation,utility_holding,high,https://investor.pgecorp.com/,Investor-owned utility; parent = listed holding company (see parent's Form 10-K)
+13407,Berkshire Hathaway Energy,utility_holding,high,https://www.brkenergy.com/,Investor-owned utility; parent = listed holding company (see parent's Form 10-K) (NV Energy)
+803,Pinnacle West Capital,utility_holding,high,https://www.pinnaclewest.com/,Investor-owned utility; parent = listed holding company (see parent's Form 10-K)
+24211,Fortis,utility_holding,high,https://www.fortisinc.com/,Investor-owned utility; parent = listed holding company (see parent's Form 10-K) (UNS Energy)
+9191,IDACORP,utility_holding,high,https://www.idacorpinc.com/,Investor-owned utility; parent = listed holding company (see parent's Form 10-K)
+15248,Portland General Electric,utility_holding,high,https://investors.portlandgeneral.com/,Investor-owned utility; parent = listed holding company (see parent's Form 10-K)
+20856,Alliant Energy,utility_holding,high,https://www.alliantenergy.com/,Investor-owned utility; parent = listed holding company (see parent's Form 10-K)
+20847,WEC Energy Group,utility_holding,high,https://www.wecenergygroup.com/,Investor-owned utility; parent = listed holding company (see parent's Form 10-K)
+3046,Duke Energy,utility_holding,high,https://www.duke-energy.com/,Investor-owned utility; parent = listed holding company (see parent's Form 10-K)
+18454,Emera,utility_holding,high,https://www.emera.com/,Investor-owned utility; parent = listed holding company (see parent's Form 10-K) (TECO Energy)
+64904,AES Corporation,name_rule,high,https://www.aes.com/,Owner name contains parent's name
+61012,AES Corporation,name_rule,high,https://www.aes.com/,Owner name contains parent's name
+67575,AES Corporation,name_rule,high,https://www.aes.com/,Owner name contains parent's name
+65552,Terra-Gen,name_rule,high,https://terra-gen.com/,Owner name contains parent's name
+64366,Terra-Gen,name_rule,high,https://terra-gen.com/,Owner name contains parent's name
+64287,Terra-Gen,name_rule,high,https://terra-gen.com/,Owner name contains parent's name
+61950,Terra-Gen,name_rule,high,https://terra-gen.com/,Owner name contains parent's name
+65859,EDP Renewables,name_rule,high,https://www.edpr.com/north-america/,Owner name contains parent's name
+65799,Enel,name_rule,high,https://www.enelnorthamerica.com/,Owner name contains parent's name
+55983,Vistra,sourced,high,https://investor.vistracorp.com/2023-08-01-Vistra-Completes-Milestone-Expansion-of-Flagship-California-Energy-Storage-System,Luminant and Moss Landing entities are Vistra subsidiaries
+54802,Vistra,sourced,high,https://investor.vistracorp.com/2023-08-01-Vistra-Completes-Milestone-Expansion-of-Flagship-California-Energy-Storage-System,Luminant and Moss Landing entities are Vistra subsidiaries
+64803,Vistra,sourced,high,https://investor.vistracorp.com/2023-08-01-Vistra-Completes-Milestone-Expansion-of-Flagship-California-Energy-Storage-System,Luminant and Moss Landing entities are Vistra subsidiaries
+63805,AES Corporation,sourced,high,https://www.aes.com/energy-projects/bellefield-solar-storage,"Bellefield; AES long-term owner/operator (GEM lists Avantus, superseded)"
+65550,Calpine,sourced,high,https://calpine.com/?p=1675,Nova Power Bank; Calpine (acquired by Constellation after the 2025 reference date)
+64503,Primergy Solar,sourced,high,https://www.businesswire.com/news/home/20240718110673/en/Historic-Gemini-Solar-Energy-Storage-Project-Reaches-Commercial-Operations-in-Nevada/,Gemini; Primergy (Quinbrook-owned)
+64654,Axium Infrastructure,sourced,high,https://www.energy-storage.news/canadian-solar-sells-majority-stake-in-1-4gwh-california-battery-energy-storage-project/,Crimson; Axium 80% / Recurrent 20%
+66352,SMT Energy,sourced,medium,https://www.energy-storage.news/smt-energy-breaks-ground-on-320mwh-texas-bess/,
+64999,Terra-Gen,sourced,medium,https://terra-gen.com/?p=653,Edwards Sanborn 1B entities
+64993,Terra-Gen,sourced,medium,https://terra-gen.com/?p=653,Edwards Sanborn 1B entities
+64365,Clearway Energy Group,sourced,high,https://www.energy-storage.news/californias-biggest-hybrid-renewable-power-plant-under-construction-clearway-says,Daggett
+64364,Clearway Energy Group,sourced,high,https://www.energy-storage.news/californias-biggest-hybrid-renewable-power-plant-under-construction-clearway-says,Daggett
+66480,Clearway Energy Group,sourced,high,https://www.energy-storage.news/californias-biggest-hybrid-renewable-power-plant-under-construction-clearway-says,Daggett
+65368,Ørsted,sourced,high,https://www.nsenergybusiness.com/projects/eleven-mile-solar-center-arizona-us/,Ørsted 50% + operator; ECP 50%
+66152,Longroad Energy,sourced,high,https://www.longroadenergy.com/portfolio/sun-streams-4/,Sun Streams 3/4 and Serrano (https://www.longroadenergy.com/portfolio/serrano/)
+66151,Longroad Energy,sourced,high,https://www.longroadenergy.com/portfolio/sun-streams-4/,Sun Streams 3/4 and Serrano (https://www.longroadenergy.com/portfolio/serrano/)
+66226,Longroad Energy,sourced,high,https://www.longroadenergy.com/portfolio/sun-streams-4/,Sun Streams 3/4 and Serrano (https://www.longroadenergy.com/portfolio/serrano/)
+67387,Perfect Power (SER Capital Partners),sourced,medium,https://www.businesswire.com/news/home/20260730231701/en/,Jaguar Energy Center; owned by Perfect Power (SER Capital Partners) at 31 Dec 2025; FIC Partners acquisition announced 30 Jul 2026 (after reference date)
+65751,Recurrent Energy,sourced,medium,https://recurrentenergy.com/es/project/papago-storage/,Papago; later sale to Harbert reported (date unverified)
+66057,Plus Power,sourced,high,https://www.energy-storage.news/srp-and-plus-power-to-launch-construction-of-1gwh-bess-in-arizona-for-mid-2024-cod,"Rodeo Ranch (https://www.rodeoranchenergystorage.com/about), Sierra Estrella, Ebony"
+65418,Plus Power,sourced,high,https://www.energy-storage.news/srp-and-plus-power-to-launch-construction-of-1gwh-bess-in-arizona-for-mid-2024-cod,"Rodeo Ranch (https://www.rodeoranchenergystorage.com/about), Sierra Estrella, Ebony"
+66111,Plus Power,sourced,high,https://www.energy-storage.news/srp-and-plus-power-to-launch-construction-of-1gwh-bess-in-arizona-for-mid-2024-cod,"Rodeo Ranch (https://www.rodeoranchenergystorage.com/about), Sierra Estrella, Ebony"
+66717,TransGrid Energy,sourced,high,https://www.energy-storage.news/transgrid-secures-us1-4-billion-for-two-arizona-bess,Atlas VII and IX
+66719,TransGrid Energy,sourced,high,https://www.energy-storage.news/transgrid-secures-us1-4-billion-for-two-arizona-bess,Atlas VII and IX
+65502,ENGIE,sourced,medium,https://www.engie-na.com/?p=12233,Five Wells listed in ENGIE NA portfolio
+67227,ENGIE,sourced,low,https://cleanview.co/power-projects/operating/battery-storage-projects/ercot/69026/tanzanite-storage,Tanzanite; tracker only - sensitivity
+65652,NextEra Energy,sourced,high,https://www.investor.nexteraenergy.com/news-and-events/news-releases/2020/08-31-2020-170028306,"Sonoran, Skeleton Creek, McCoy, Blythe II/III, Desert Peak (https://www.energy-storage.news/california-utility-sces-latest-battery-storage-contracts-to-take-company-beyond-2gw-mark), Sunlight Storage (BLM decision record)"
+62023,NextEra Energy,sourced,high,https://www.investor.nexteraenergy.com/news-and-events/news-releases/2020/08-31-2020-170028306,"Sonoran, Skeleton Creek, McCoy, Blythe II/III, Desert Peak (https://www.energy-storage.news/california-utility-sces-latest-battery-storage-contracts-to-take-company-beyond-2gw-mark), Sunlight Storage (BLM decision record)"
+58451,NextEra Energy,sourced,high,https://www.investor.nexteraenergy.com/news-and-events/news-releases/2020/08-31-2020-170028306,"Sonoran, Skeleton Creek, McCoy, Blythe II/III, Desert Peak (https://www.energy-storage.news/california-utility-sces-latest-battery-storage-contracts-to-take-company-beyond-2gw-mark), Sunlight Storage (BLM decision record)"
+59843,NextEra Energy,sourced,high,https://www.investor.nexteraenergy.com/news-and-events/news-releases/2020/08-31-2020-170028306,"Sonoran, Skeleton Creek, McCoy, Blythe II/III, Desert Peak (https://www.energy-storage.news/california-utility-sces-latest-battery-storage-contracts-to-take-company-beyond-2gw-mark), Sunlight Storage (BLM decision record)"
+59844,NextEra Energy,sourced,high,https://www.investor.nexteraenergy.com/news-and-events/news-releases/2020/08-31-2020-170028306,"Sonoran, Skeleton Creek, McCoy, Blythe II/III, Desert Peak (https://www.energy-storage.news/california-utility-sces-latest-battery-storage-contracts-to-take-company-beyond-2gw-mark), Sunlight Storage (BLM decision record)"
+65168,NextEra Energy,sourced,high,https://www.investor.nexteraenergy.com/news-and-events/news-releases/2020/08-31-2020-170028306,"Sonoran, Skeleton Creek, McCoy, Blythe II/III, Desert Peak (https://www.energy-storage.news/california-utility-sces-latest-battery-storage-contracts-to-take-company-beyond-2gw-mark), Sunlight Storage (BLM decision record)"
+65059,NextEra Energy,sourced,high,https://www.investor.nexteraenergy.com/news-and-events/news-releases/2020/08-31-2020-170028306,"Sonoran, Skeleton Creek, McCoy, Blythe II/III, Desert Peak (https://www.energy-storage.news/california-utility-sces-latest-battery-storage-contracts-to-take-company-beyond-2gw-mark), Sunlight Storage (BLM decision record)"
+65625,NextEra Energy,sourced,medium,https://www.blm.gov/press-release/blm-announces-sunlight-storage-ii-battery-system-fully-operational,Sunlight Storage II at Desert Sunlight; NextEra link inferred from phase I
+67092,Copenhagen Infrastructure Partners,sourced,high,https://www.energy-storage.news/copenhagen-infrastructure-partners-buys-arizona-bess-project-through-flagship-ci-v-fund/,Scatter Wash
+63512,LS Power,sourced,high,https://www.lspower.com/?p=17973,Gateway; Diablo and LeConte named as LS Power projects
+61684,LS Power,sourced,high,https://www.lspower.com/?p=17973,Gateway; Diablo and LeConte named as LS Power projects
+64282,LS Power,sourced,high,https://www.lspower.com/?p=17973,Gateway; Diablo and LeConte named as LS Power projects
+66354,esVolta,sourced,medium,https://www.energy-storage.news/apex-esvolta-put-texas-bess-projects-into-commercial-operation/,Anole
+66351,Captona,sourced,low,https://www.cleanview.co/power-projects/operating/battery-storage-projects/texas/67738/citadel-battery-storage-plant,Citadel; developer per tracker
+66994,Eni Plenitude,sourced,high,https://www.energy-storage.news/eni-plenitude-constructs-200mw-400mwh-texas-bess/,Guajillo
+67269,CIM Group,sourced,medium,https://www.gem.wiki/Westland_solar_farm,Westlands Solar Blue
+65428,Jupiter Power,sourced,high,https://www.energy-storage.news/jupiter-power-brings-operational-bess-capacity-in-texas-to-450mwh-with-second-large-scale-project,"Callisto I, Crossett (PUCT: wholly owned subsidiary), Flower Valley II"
+65184,Jupiter Power,sourced,high,https://www.energy-storage.news/jupiter-power-brings-operational-bess-capacity-in-texas-to-450mwh-with-second-large-scale-project,"Callisto I, Crossett (PUCT: wholly owned subsidiary), Flower Valley II"
+65182,Jupiter Power,sourced,high,https://www.energy-storage.news/jupiter-power-brings-operational-bess-capacity-in-texas-to-450mwh-with-second-large-scale-project,"Callisto I, Crossett (PUCT: wholly owned subsidiary), Flower Valley II"
+67079,GridStor,sourced,high,https://www.energy-storage.news/gridstors-440mwh-texas-bess-begins-operations/,Hidden Lakes / Evelyn
+60232,Enlight Renewable Energy,sourced,high,https://www.energy-storage.news/enlight-commissions-solar-plus-storage-project-in-new-mexico,Clenera is Enlight's US subsidiary
+66217,Copia Power,sourced,high,https://www.hollandhart.com/holland-hart-represents-copia-power-in-12-billion-construction-loan-financing-for-arizona-solar-and-storage-projects,Carlyle-backed
+56201,ENGIE,self,high,,Reported owner is itself the operating platform
+67192,RWE,self,high,,Reported owner is itself the operating platform
+67582,Intersect Power,self,high,,Reported owner is itself the operating platform
+63289,Key Capture Energy,self,high,,Reported owner is itself the operating platform
+62759,Geronimo Power,self,high,,Reported owner is itself the operating platform
+50123,Leeward Renewable Energy,self,high,,Reported owner is itself the operating platform
+64172,Arevon,self,high,,Reported owner is itself the operating platform
+65075,Manulife Infrastructure,self,high,,Reported owner is itself the operating platform
+49893,Invenergy,self,high,,Reported owner is itself the operating platform
+57416,Acciona,self,high,,Reported owner is itself the operating platform
+58764,Origis Energy,self,high,,Reported owner is itself the operating platform
+61060,Cypress Creek Renewables,self,high,,Reported owner is itself the operating platform
+20323,Wellhead,self,high,,Reported owner is itself the operating platform
+66317,"Kola Energy Storage, LLC",unresolved,,,"No public parent found; left at reported level (Libra: possibly ENGIE, unconfirmed)"
+65805,"GulfStar Power, LLC",unresolved,,,"No public parent found; left at reported level (Libra: possibly ENGIE, unconfirmed)"
+66346,"Silver Peak Solar, LLC",unresolved,,,"No public parent found; left at reported level (Libra: possibly ENGIE, unconfirmed)"
+67139,Libra Storage LLC,unresolved,,,"No public parent found; left at reported level (Libra: possibly ENGIE, unconfirmed)"

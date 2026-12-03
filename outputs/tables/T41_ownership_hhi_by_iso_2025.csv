@@ -1,0 +1,11 @@
+iso,mw,owners_reported,parents,hhi_reported_owner,hhi_parent,top_parent,top_parent_share_pct,top3_parent_share_pct
+CAISO,15759.8,171,153,183.7,411.7,Terra-Gen,10.8,29.5
+ERCOT,14109.3,121,116,285.3,404.0,ENGIE,16.3,24.1
+Non-ISO West,8513.0,82,80,245.2,293.4,Longroad Energy,8.6,16.9
+Non-ISO Southeast,1812.7,24,24,3330.8,3330.8,NextEra Energy,56.0,69.3
+MISO,803.9,22,22,1598.5,1598.5,AES Corporation,24.9,61.4
+ISO-NE,772.7,105,105,1001.6,1001.6,Cross Town Energy Storage LLC,22.6,48.9
+Non-ISO AK/HI,648.6,18,18,1546.3,1546.3,"Kapolei Energy Storage I, LLC",28.5,57.6
+PJM,515.9,35,35,722.0,722.0,"BHER Ravenswood Solar 1, LLC",15.3,40.0
+SPP,451.5,12,12,3620.7,3620.7,NextEra Energy,55.8,84.6
+NYISO,255.2,35,35,545.3,545.3,"NineDot Holdings, LLC",10.2,27.7

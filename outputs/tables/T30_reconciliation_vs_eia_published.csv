@@ -1,0 +1,7 @@
+metric,this_study_mw,eia_published_mw,eia_published_text,eia_source,reproduced_from_eia_file_mw,reproduced_basis,diff_vs_published_pct,diff_vs_reproduced_pct
+End-2024 operating battery MW,27608.7,26000,>26 GW,https://www.eia.gov/todayinenergy/detail.php?id=64705 (12 Mar 2025),26467.3,"860M Jan 2025, all operating BA",6.2,4.3
+2024 battery additions MW,11064.8,10400,10.4 GW,https://www.eia.gov/todayinenergy/detail.php?id=64705 (12 Mar 2025),10430.1,"860M Jan 2025, operating year 2024",6.4,6.1
+End-2025 operating battery MW,43642.6,43600,43.6 GW,https://www.eia.gov/todayinenergy/detail.php?id=67925 (7 Aug 2026),,,0.1,
+2025 battery additions MW,16375.0,15000,record 15 GW,https://www.eia.gov/todayinenergy/detail.php?id=67205 (20 Feb 2026),15587.2,"860M Jan 2026, operating year 2025",9.2,5.1
+Jan-Jun 2026 battery additions MW,8989.6,8300,8.3 GW,https://www.eia.gov/todayinenergy/detail.php?id=67925 (7 Aug 2026),8587.0,"860M Jul 2026, operating year 2026 months 1-6",8.3,4.7
+Mid-2026 operating battery MW,53307.3,52000,nearly 52 GW,https://www.eia.gov/todayinenergy/detail.php?id=67925 (7 Aug 2026),,This-study value from 860M Jul 2026,2.5,

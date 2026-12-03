@@ -1,0 +1,16 @@
+{
+  "requests_total": 38201,
+  "battery_requests": 10664,
+  "battery_requests_missing_mw": 3760,
+  "battery_requests_missing_mw_by_config": {
+    "Hybrid": 3760
+  },
+  "active_battery_gw": 544.1,
+  "active_battery_requests": 3969,
+  "active_hybrid_share_pct": 29.2,
+  "active_battery_ia_executed_gw": 117.2,
+  "completion_2010_2020_pct_mw": 6.7,
+  "withdrawn_2010_2020_pct_mw": 59.5,
+  "completion_2010_2020_pct_n": 9.3,
+  "operational_battery_gw_in_queue_data": 19.3
+}

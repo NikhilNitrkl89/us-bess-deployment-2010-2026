@@ -1,0 +1,21 @@
+plant_id,plant_name,state,iso,first_op_year,last_op_year,n_units,n_operating_units,mw_operating_2025,mwh_operating_2025,duration_h_operating,mw_total,mwh_total,hybrid_class,owner_name
+66494,Menifee Power Bank,CA,CAISO,2024.0,2025.0,5,5,680.0,2720.0,4.0,680.0,2720.0,Standalone,"Nova Power, LLC"
+64210,Bellefield Solar and Energy Storage Farm,CA,CAISO,2025.0,2025.0,1,1,500.0,2000.0,4.0,500.0,2000.0,Co-located solar,50LW 8me LLC
+67680,Kola Energy Center,CA,CAISO,2025.0,2025.0,2,2,400.0,1800.0,4.5,400.0,1800.0,Standalone,"Kola Energy Storage, LLC"
+260,Dynegy Moss Landing Power Plant Hybrid,CA,CAISO,2021.0,2023.0,3,2,450.0,1800.0,4.0,750.0,3000.0,Co-located other generation,Dynegy -Moss Landing LLC
+65140,Crimson,CA,CAISO,2022.0,2022.0,2,2,350.0,1400.0,4.0,350.0,1400.0,Standalone,Axium Infrastructure US Inc.
+65987,Desert Peak Energy Storage I,CA,CAISO,2023.0,2023.0,1,1,325.0,1300.0,4.0,325.0,1300.0,Standalone,"Desert Peak Energy Storage I, LLC"
+67474,Harquahala 2,AZ,Non-ISO West,2025.0,2025.0,1,1,300.0,1200.0,4.0,300.0,1200.0,Co-located solar,Copia Power
+67291,Sun Streams 4,AZ,Non-ISO West,2025.0,2025.0,1,1,300.0,1200.0,4.0,300.0,1200.0,Co-located solar,"Sun Streams Expansion, LLC"
+66779,Papago Energy Storage,AZ,Non-ISO West,2025.0,2025.0,1,1,300.0,1200.0,4.0,300.0,1200.0,Standalone,RE Papago LLC
+66694,Atrisco Energy Storage,NM,Non-ISO West,2024.0,2024.0,1,1,300.0,1200.0,4.0,300.0,1200.0,Standalone,Clenera LLC
+68322,Atlas VII,AZ,CAISO,2025.0,2025.0,2,2,300.0,1200.0,4.0,300.0,1200.0,Standalone,Atlas VII LLC
+66263,Eleven Mile Solar Center,AZ,Non-ISO West,2024.0,2024.0,1,1,300.0,1200.0,4.0,300.0,1200.0,Co-located solar,"Eleven Mile Solar Center, LLC"
+67736,Silver Peak,NV,CAISO,2025.0,2025.0,3,3,279.0,1116.0,4.0,279.0,1116.0,Standalone,"Silver Peak Solar, LLC"
+66627,Sonoran Solar Energy,AZ,Non-ISO West,2023.0,2023.0,1,1,260.0,1040.0,4.0,260.0,1040.0,Co-located solar,"Sonoran Solar Energy, LLC"
+62494,Skeleton Creek Energy Center Hybrid,OK,SPP,2025.0,2025.0,1,1,252.0,1008.0,4.0,252.0,1008.0,Co-located solar+wind,Skeleton Creek Energy Center
+66334,Sierra Estrella Energy Storage,AZ,Non-ISO West,2024.0,2024.0,1,1,250.0,1000.0,4.0,250.0,1000.0,Standalone,"Sierra Estrella Energy Storage, LLC"
+63834,Gateway Energy Storage System,CA,CAISO,2020.0,2020.0,1,1,250.0,1000.0,4.0,250.0,1000.0,Standalone,"Gateway Energy Storage, LLC"
+64633,Rexford Solar Farm,CA,CAISO,2025.0,2025.0,1,1,240.0,960.0,4.0,240.0,960.0,Co-located solar,AES Clean Energy
+65857,Sunlight Storage,CA,CAISO,2022.0,2022.0,1,1,230.0,920.0,4.0,230.0,920.0,Standalone,"Sunlight Storage, LLC"
+58462,McCoy Solar Energy Project Hybrid,CA,CAISO,2021.0,2021.0,1,1,230.0,920.0,4.0,230.0,920.0,Co-located solar,"McCoy Solar, LLC"

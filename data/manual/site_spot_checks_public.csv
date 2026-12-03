@@ -1,0 +1,20 @@
+site,eia_plant_id,public_mw,public_mwh,public_source,mw_match,mwh_match,note
+Moss Landing (Vistra) all phases,260,750.0,3000,https://investor.vistracorp.com/2023-08-01-Vistra-Completes-Milestone-Expansion-of-Flagship-California-Energy-Storage-System,yes,yes,Phase I (300 MW/1200 MWh) retired 2025 in EIA; operating 450/1800
+Nova Power Bank (Menifee),66494,680.0,2720,https://calpine.com/?p=1675,yes,yes,
+Gemini Solar + Storage,63352,380.0,1400-1416,https://www.energy-storage.news/contractors-1416mwh-bess-colocated-gemini-project-in-nevada,yes,NO,EIA MWh = MW (likely data-entry error)
+Crimson Storage,65140,350.0,1400,https://www.energy-storage.news/crimson-energy-storage-350mw-1400mwh-battery-storage-plant-comes-online-in-california,yes,yes,
+Edwards Sanborn (13 EIA plants),64712+64713+64877+64878+64879+64928+64929+65672+65673+65674+65675+65676+65677,,3287,https://mortenson.com/projects/edwards-sanborn-solar-plus-storage,,NO (-20%),Three units report MWh = MW
+Gateway Energy Storage,63834,250.0,230-250,https://www.energy-storage.news/amid-californias-heatwaves-and-fires-worlds-largest-battery-project-is-being-switched-on,yes,NO (x4),EIA revised 250 -> 1000 MWh; no public source for augmentation found
+Eleven Mile Solar Center,66263,300.0,1200,https://www.nsenergybusiness.com/projects/eleven-mile-solar-center-arizona-us/,yes,yes,
+Sun Streams 4,67291,300.0,1200,https://www.longroadenergy.com/portfolio/sun-streams-4/,yes,yes,
+Sonoran Solar Energy Center,66627,260.0,~1000,https://www.pv-tech.org/arizona-utility-srp-nextera-energy-commission-260mw-solar-plus-storage-plant/,yes,yes (4%),
+Scatter Wash,67454+67455,255.0,1020,https://www.businesswire.com/news/home/20240221070832/en/Strata-Clean-Energy-Secures-559-Million-Financing-for-1GWh-Battery-Energy-Storage-Project-in-Arizona,yes,yes,
+Atrisco,66694,,1200,https://www.energy-storage.news/enlight-commissions-solar-plus-storage-project-in-new-mexico,,yes,
+Sierra Estrella,66334,250.0,1000,https://sierraestrellaenergystorage.com/about,yes,yes,
+Callisto I,66338,200.0,400,https://www.energy-storage.news/jupiter-power-puts-houstons-first-large-scale-bess-into-action-in-texas-ercot-market/,NO (+12%),NO (-50%),Possible swap with Crossett MWh
+Crossett,66009,200.0,200,https://www.power-eng.com/energy-storage/long-duration-energy-storage/jupiter-power-200-mw-200-mwh-battery-storage-facility-now-online-in-texas/,yes,NO (x2),Possible swap with Callisto MWh
+Bellefield (phase 1),64210,500.0,2000 (4 h),https://www.aes.com/energy-projects/bellefield-solar-storage,yes,yes,
+Hidden Lakes Reliability Project,68809,220.0,440,https://www.energy-storage.news/gridstors-440mwh-texas-bess-begins-operations/,yes,yes,
+Guajillo,68613,200.0,400,https://www.energy-storage.news/eni-plenitude-constructs-200mw-400mwh-texas-bess/,NO (+14%),NO,EIA MWh = MW
+Sunlight Storage,65857,230.0,920,https://www.energy-storage.news/230mw-bess-comes-online-at-bureau-of-land-management-site-in-california/,yes,yes,
+Manatee Energy Storage,60014,409.0,n/c,https://www.eia.gov/todayinenergy/detail.php?id=67925,yes,not checked,
