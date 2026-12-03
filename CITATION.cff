@@ -6,6 +6,14 @@ authors:
     given-names: "Nikhil"
     affiliation: "Independent Researcher, Sunnyvale, California, USA"
 version: "1.0.0"
+doi: "10.5281/zenodo.24766732"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24766731"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24766732"
+    description: "Version DOI (v1.0.0)"
 date-released: "2026-12-02"
 license: "MIT"
 repository-code: "https://github.com/NikhilNitrkl89/us-bess-deployment-2010-2026"

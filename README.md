@@ -1,5 +1,7 @@
 # US utility-scale battery storage deployment, 2010–2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24766731.svg)](https://doi.org/10.5281/zenodo.24766731)
+
 Reproducible code and processed data for a unit-level analysis of every utility-scale battery unit reported to the U.S. Energy Information Administration (Form EIA-860, 2010–2025), linked to operating data (EIA-923), the preliminary monthly inventory (EIA-860M, through October 2026) and interconnection-queue data (LBNL *Queued Up*, through 2025).
 
 It accompanies the manuscript *"Evolution of Utility-Scale Battery Energy Storage Deployment in the United States, 2010–2026: Trends in Capacity, Duration, Site Size, Geography, Hybridization, and Operations"* by Nikhil Kumar (in preparation).
@@ -67,7 +69,12 @@ From `code/`, run in this order:
 
 ## Citation
 
-See `CITATION.cff`. A DOI will be added after the first archived release on Zenodo.
+See `CITATION.cff`. Archived on Zenodo:
+
+- **This version (v1.0.0):** https://doi.org/10.5281/zenodo.24766732
+- **All versions (always resolves to the latest):** https://doi.org/10.5281/zenodo.24766731
+
+> Kumar, N. (2026). *US utility-scale battery storage deployment, 2010–2026: unit-level panel, code and analysis* (v1.0.0) [Code and dataset]. Zenodo. https://doi.org/10.5281/zenodo.24766732
 
 ## Acknowledgement of tools
 
